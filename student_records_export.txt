@@ -1,0 +1,43 @@
+==========================================
+   DIGITAL STUDENT ID SYSTEM
+       COMPLETE STUDENT RECORDS
+==========================================
+Total Students: 2
+Generated on  : Wed Apr 08 13:10:38 IST 2026
+==========================================
+
+Record #1
+------------------------------------------
+Student ID   : COM241001
+Name         : ASHVANTH P S
+Reg Number   : 25BCS010
+Course       : B.E.
+Department   : Computer Science
+Year         : I Year
+Section      : A
+Email        : 25bcs010@kgcas.com
+Phone        : 
+Blood Group  : O+
+Date of Birth: 08/09/2007
+Gender       : Male
+Address      : 1234567890
+
+Record #2
+------------------------------------------
+Student ID   : COM241002
+Name         : BOOPALAN
+Reg Number   : 25BATCH-STAFF
+Course       : B.E.
+Department   : Computer Science
+Year         : I Year
+Section      : A
+Email        : boopalan.s@kgcas.com
+Phone        : 0987654321
+Blood Group  : A+
+Date of Birth: 
+Gender       : Male
+Address      : 
+
+==========================================
+              END OF REPORT
+==========================================

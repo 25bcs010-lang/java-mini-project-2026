@@ -1,0 +1,1002 @@
+# Digital Student ID System - Student Records
+# Format: ID|Name|RegNo|Dept|Year|Section|Email|Phone|Blood|DOB|Address|Gender|Course
+STU240001|Arun Kumar|24REG0001|Computer Science|I Year|A|arun.1@kgcas.com|9801000001|O+|15/03/2004|Chennai|Male|B.Tech
+STU240002|Bala Raja|24REG0002|Mechanical Engineering|II Year|B|bala.2@kgcas.com|9801000002|A+|22/07/2003|Coimbatore|Male|B.E.
+STU240003|Chitra Devi|24REG0003|Information Technology|III Year|C|chitra.3@kgcas.com|9801000003|B+|10/01/2002|Madurai|Female|B.Tech
+STU240004|Deepak Sri|24REG0004|Electrical & Electronics|IV Year|D|deepak.4@kgcas.com|9801000004|AB-|05/11/2003|Trichy|Male|B.E.
+STU240005|Eswar Bose|24REG0005|AI & Data Science|I Year|A|eswar.5@kgcas.com|9801000005|O-|30/03/2004|Salem|Male|B.Tech
+STU240006|Farhana Mary|24REG0006|Cyber Security|II Year|B|farhana.6@kgcas.com|9801000006|A-|12/07/2004|Tiruppur|Female|B.Tech
+STU240007|Ganesh Charan|24REG0007|Physics|III Year|C|ganesh.7@kgcas.com|9801000007|B-|18/02/2003|Erode|Male|B.Sc.
+STU240008|Harini Varma|24REG0008|Chemistry|IV Year|D|harini.8@kgcas.com|9801000008|AB+|25/12/2002|Vellore|Female|B.Sc.
+STU240009|Indran Vijay|24REG0009|Mathematics|I Year|A|indran.9@kgcas.com|9801000009|O+|14/09/2004|Thoothukudi|Male|B.Sc.
+STU240010|Janani Mani|24REG0010|English|II Year|B|janani.10@kgcas.com|9801000010|A+|07/04/2003|Kanyakumari|Female|B.A.
+STU240011|Karthik S|24REG0011|Tamil|III Year|C|karthik.11@kgcas.com|9801000011|B+|21/06/2004|Chennai|Male|B.A.
+STU240012|Lavanya P|24REG0012|Commerce|IV Year|D|lavanya.12@kgcas.com|9801000012|O-|30/10/2003|Coimbatore|Female|B.Com
+STU240013|Mani G|24REG0013|Business Admin|I Year|A|mani.13@kgcas.com|9801000013|AB-|15/05/2004|Madurai|Male|MBA
+STU240014|Nandhini V|24REG0014|Civil Engineering|II Year|B|nandhini.14@kgcas.com|9801000014|A-|11/02/2005|Trichy|Female|M.Tech
+STU240015|Om R|24REG0015|Electronics & Comm.|III Year|C|om.15@kgcas.com|9801000015|B-|02/08/2003|Salem|Male|MCA
+STU240016|Pavithra A|24REG0016|Computer Science|IV Year|D|pavithra.16@kgcas.com|9801000016|O+|19/11/2002|Tiruppur|Female|M.Sc.
+STU240017|Quinn K|24REG0017|Information Technology|I Year|A|quinn.17@kgcas.com|9801000017|A+|05/01/2005|Erode|Female|M.Com
+STU240018|Ram L|24REG0018|Mechanical Engineering|II Year|B|ram.18@kgcas.com|9801000018|B+|17/04/2004|Vellore|Male|M.A.
+STU240019|Sneha M|24REG0019|Electronics & Comm.|III Year|C|sneha.19@kgcas.com|9801000019|O-|23/09/2003|Thoothukudi|Female|B.E.
+STU240020|Tarun N|24REG0020|Computer Science|IV Year|D|tarun.20@kgcas.com|9801000020|AB+|12/12/2002|Kanyakumari|Male|B.Tech
+STU240021|Arun Raja|24REG0021|Mechanical Engineering|I Year|A|arun.21@kgcas.com|9801000021|A-|15/03/2005|Chennai|Male|B.E.
+STU240022|Bala Devi|24REG0022|Information Technology|II Year|B|bala.22@kgcas.com|9801000022|B-|22/07/2004|Coimbatore|Male|B.Tech
+STU240023|Chitra Sri|24REG0023|Electrical & Electronics|III Year|C|chitra.23@kgcas.com|9801000023|O+|10/01/2003|Madurai|Female|B.E.
+STU240024|Deepak Bose|24REG0024|AI & Data Science|IV Year|D|deepak.24@kgcas.com|9801000024|AB-|05/11/2002|Trichy|Male|B.Tech
+STU240025|Eswar Mary|24REG0025|Cyber Security|I Year|A|eswar.25@kgcas.com|9801000025|A+|30/03/2005|Salem|Male|B.Tech
+STU240026|Farhana Charan|24REG0026|Physics|II Year|B|farhana.26@kgcas.com|9801000026|B+|12/07/2005|Tiruppur|Female|B.Sc.
+STU240027|Ganesh Varma|24REG0027|Chemistry|III Year|C|ganesh.27@kgcas.com|9801000027|O-|18/02/2004|Erode|Male|B.Sc.
+STU240028|Harini Vijay|24REG0028|Mathematics|IV Year|D|harini.28@kgcas.com|9801000028|AB+|25/12/2003|Vellore|Female|B.Sc.
+STU240029|Indran Mani|24REG0029|English|I Year|A|indran.29@kgcas.com|9801000029|A-|14/09/2005|Thoothukudi|Male|B.A.
+STU240030|Janani S|24REG0030|Tamil|II Year|B|janani.30@kgcas.com|9801000030|B-|07/04/2004|Kanyakumari|Female|B.A.
+STU240031|Karthik P|24REG0031|Commerce|III Year|C|karthik.31@kgcas.com|9801000031|O+|21/06/2003|Chennai|Male|B.Com
+STU240032|Lavanya G|24REG0032|Business Admin|IV Year|D|lavanya.32@kgcas.com|9801000032|AB-|30/10/2002|Coimbatore|Female|B.Com
+STU240033|Mani V|24REG0033|Civil Engineering|I Year|A|mani.33@kgcas.com|9801000033|A+|15/05/2005|Madurai|Male|B.E.
+STU240034|Nandhini R|24REG0034|Electronics & Comm.|II Year|B|nandhini.34@kgcas.com|9801000034|B+|11/02/2005|Trichy|Female|B.E.
+STU240035|Om A|24REG0035|Computer Science|III Year|C|om.35@kgcas.com|9801000035|O-|02/08/2004|Salem|Male|B.Tech
+STU240036|Pavithra K|24REG0036|Information Technology|IV Year|D|pavithra.36@kgcas.com|9801000036|AB+|19/11/2003|Tiruppur|Female|B.Tech
+STU240037|Quinn L|24REG0037|Mechanical Engineering|I Year|A|quinn.37@kgcas.com|9801000037|A-|05/01/2006|Erode|Female|B.E.
+STU240038|Ram M|24REG0038|Electronics & Comm.|II Year|B|ram.38@kgcas.com|9801000038|B-|17/04/2005|Vellore|Male|B.E.
+STU240039|Sneha N|24REG0039|Computer Science|III Year|C|sneha.39@kgcas.com|9801000039|O+|23/09/2004|Thoothukudi|Female|B.Tech
+STU240040|Tarun S|24REG0040|Information Technology|IV Year|D|tarun.40@kgcas.com|9801000040|AB-|12/12/2003|Kanyakumari|Male|B.Tech
+STU240041|Arun Devi|24REG0041|Electrical & Electronics|I Year|A|arun.41@kgcas.com|9801000041|A+|15/03/2005|Chennai|Male|B.E.
+STU240042|Bala Sri|24REG0042|AI & Data Science|II Year|B|bala.42@kgcas.com|9801000042|B+|22/07/2005|Coimbatore|Male|B.Tech
+STU240043|Chitra Bose|24REG0043|Cyber Security|III Year|C|chitra.43@kgcas.com|9801000043|O-|10/01/2004|Madurai|Female|B.Tech
+STU240044|Deepak Mary|24REG0044|Physics|IV Year|D|deepak.44@kgcas.com|9801000044|AB+|05/11/2003|Trichy|Male|B.Sc.
+STU240045|Eswar Charan|24REG0045|Chemistry|I Year|A|eswar.45@kgcas.com|9801000045|A-|30/03/2006|Salem|Male|B.Sc.
+STU240046|Farhana Varma|24REG0046|Mathematics|II Year|B|farhana.46@kgcas.com|9801000046|B-|12/07/2005|Tiruppur|Female|B.Sc.
+STU240047|Ganesh Vijay|24REG0047|English|III Year|C|ganesh.47@kgcas.com|9801000047|O+|18/02/2004|Erode|Male|B.A.
+STU240048|Harini Mani|24REG0048|Tamil|IV Year|D|harini.48@kgcas.com|9801000048|AB-|25/12/2003|Vellore|Female|B.A.
+STU240049|Indran S|24REG0049|Commerce|I Year|A|indran.49@kgcas.com|9801000049|A+|14/09/2006|Thoothukudi|Male|B.Com
+STU240050|Janani S|24REG0050|Business Admin|II Year|B|janani.50@kgcas.com|9801000050|B+|07/04/2005|Kanyakumari|Female|B.Com
+STU240051|Karthik P|24REG0051|Civil Engineering|III Year|C|karthik.51@kgcas.com|9801000051|O-|21/06/2004|Chennai|Male|B.E.
+STU240052|Lavanya G|24REG0052|Electronics & Comm.|IV Year|D|lavanya.52@kgcas.com|9801000052|AB+|30/10/2003|Coimbatore|Female|B.E.
+STU240053|Mani V|24REG0053|Computer Science|I Year|A|mani.53@kgcas.com|9801000053|A-|15/05/2006|Madurai|Male|B.Tech
+STU240054|Nandhini R|24REG0054|Information Technology|II Year|B|nandhini.54@kgcas.com|9801000054|B-|11/02/2005|Trichy|Female|B.Tech
+STU240055|Om A|24REG0055|Mechanical Engineering|III Year|C|om.55@kgcas.com|9801000055|O+|02/08/2004|Salem|Male|B.E.
+STU240056|Pavithra K|24REG0056|Electrical & Electronics|IV Year|D|pavithra.56@kgcas.com|9801000056|AB-|19/11/2003|Tiruppur|Female|B.E.
+STU240057|Quinn L|24REG0057|AI & Data Science|I Year|A|quinn.57@kgcas.com|9801000057|A+|05/01/2006|Erode|Female|B.Tech
+STU240058|Ram M|24REG0058|Cyber Security|II Year|B|ram.58@kgcas.com|9801000058|B+|17/04/2005|Vellore|Male|B.Tech
+STU240059|Sneha N|24REG0059|Physics|III Year|C|sneha.59@kgcas.com|9801000059|O-|23/09/2004|Thoothukudi|Female|B.Sc.
+STU240060|Tarun S|24REG0060|Chemistry|IV Year|D|tarun.60@kgcas.com|9801000060|AB+|12/12/2003|Kanyakumari|Male|B.Sc.
+STU240061|Arun Devi|24REG0061|Mathematics|I Year|A|arun.61@kgcas.com|9801000061|A-|15/03/2006|Chennai|Male|B.Sc.
+STU240062|Bala Sri|24REG0062|English|II Year|B|bala.62@kgcas.com|9801000062|B-|22/07/2005|Coimbatore|Male|B.A.
+STU240063|Chitra Bose|24REG0063|Tamil|III Year|C|chitra.63@kgcas.com|9801000063|O+|10/01/2004|Madurai|Female|B.A.
+STU240064|Deepak Mary|24REG0064|Commerce|IV Year|D|deepak.64@kgcas.com|9801000064|AB-|05/11/2003|Trichy|Male|B.Com
+STU240065|Eswar Charan|24REG0065|Business Admin|I Year|A|eswar.65@kgcas.com|9801000065|A+|30/03/2006|Salem|Male|B.Com
+STU240066|Farhana Varma|24REG0066|Civil Engineering|II Year|B|farhana.26@kgcas.com|9801000066|B+|12/07/2005|Tiruppur|Female|B.E.
+STU240067|Ganesh Vijay|24REG0067|Electronics & Comm.|III Year|C|ganesh.27@kgcas.com|9801000067|O-|18/02/2004|Erode|Male|B.E.
+STU240068|Harini Mani|24REG0068|Computer Science|IV Year|D|harini.28@kgcas.com|9801000068|AB+|25/12/2003|Vellore|Female|B.Tech
+STU240069|Indran S|24REG0069|Information Technology|I Year|A|indran.29@kgcas.com|9801000069|A-|14/09/2006|Thoothukudi|Male|B.Tech
+STU240070|Janani S|24REG0070|Mechanical Engineering|II Year|B|janani.30@kgcas.com|9801000070|B-|07/04/2005|Kanyakumari|Female|B.E.
+STU240071|Karthik P|24REG0071|Electrical & Electronics|III Year|C|karthik.31@kgcas.com|9801000071|O+|21/06/2004|Chennai|Male|B.E.
+STU240072|Lavanya G|24REG0072|AI & Data Science|IV Year|D|lavanya.32@kgcas.com|9801000072|AB-|30/10/2003|Coimbatore|Female|B.Tech
+STU240073|Mani V|24REG0073|Cyber Security|I Year|A|mani.33@kgcas.com|9801000073|A+|15/05/2006|Madurai|Male|B.Tech
+STU240074|Nandhini R|24REG0074|Physics|II Year|B|nandhini.34@kgcas.com|9801000074|B+|11/02/2005|Trichy|Female|B.Sc.
+STU240075|Om A|24REG0075|Chemistry|III Year|C|om.35@kgcas.com|9801000075|O-|02/08/2004|Salem|Male|B.Sc.
+STU240076|Pavithra K|24REG0076|Mathematics|IV Year|D|pavithra.36@kgcas.com|9801000076|AB+|19/11/2003|Tiruppur|Female|B.Sc.
+STU240077|Quinn L|24REG0077|English|I Year|A|quinn.37@kgcas.com|9801000077|A-|05/01/2006|Erode|Female|B.A.
+STU240078|Ram M|24REG0078|Tamil|II Year|B|ram.38@kgcas.com|9801000078|B-|17/04/2005|Vellore|Male|B.A.
+STU240079|Sneha N|24REG0079|Commerce|III Year|C|sneha.39@kgcas.com|9801000079|O+|23/09/2004|Thoothukudi|Female|B.Com
+STU240080|Tarun S|24REG0080|Business Admin|IV Year|D|tarun.40@kgcas.com|9801000080|AB-|12/12/2003|Kanyakumari|Male|B.Com
+STU240081|Arun Devi|24REG0081|Civil Engineering|I Year|A|arun.41@kgcas.com|9801000081|A+|15/03/2006|Chennai|Male|B.E.
+STU240082|Bala Sri|24REG0082|Electronics & Comm.|II Year|B|bala.42@kgcas.com|9801000082|B+|22/07/2005|Coimbatore|Male|B.E.
+STU240083|Chitra Bose|24REG0083|Computer Science|III Year|C|chitra.43@kgcas.com|9801000083|O-|10/01/2004|Madurai|Female|B.Tech
+STU240084|Deepak Mary|24REG0084|Information Technology|IV Year|D|deepak.44@kgcas.com|9801000084|AB+|05/11/2003|Trichy|Male|B.Tech
+STU240085|Eswar Charan|24REG0085|Mechanical Engineering|I Year|A|eswar.45@kgcas.com|9801000085|A-|30/03/2006|Salem|Male|B.E.
+STU240086|Farhana Varma|24REG0086|Electrical & Electronics|II Year|B|farhana.46@kgcas.com|9801000086|B-|12/07/2005|Tiruppur|Female|B.E.
+STU240087|Ganesh Vijay|24REG0087|AI & Data Science|III Year|C|ganesh.47@kgcas.com|9801000087|O+|18/02/2004|Erode|Male|B.Tech
+STU240088|Harini Mani|24REG0088|Cyber Security|IV Year|D|harini.48@kgcas.com|9801000088|AB-|25/12/2003|Vellore|Female|B.Tech
+STU240089|Indran S|24REG0089|Physics|I Year|A|indran.49@kgcas.com|9801000089|A+|14/09/2006|Thoothukudi|Male|B.Sc.
+STU240090|Janani S|24REG0090|Chemistry|II Year|B|janani.50@kgcas.com|9801000090|B+|07/04/2005|Kanyakumari|Female|B.Sc.
+STU240091|Karthik P|24REG0091|Mathematics|III Year|C|karthik.51@kgcas.com|9801000091|O-|21/06/2004|Chennai|Male|B.Sc.
+STU240092|Lavanya G|24REG0092|English|IV Year|D|lavanya.52@kgcas.com|9801000092|AB+|30/10/2003|Coimbatore|Female|B.A.
+STU240093|Mani V|24REG0093|Tamil|I Year|A|mani.53@kgcas.com|9801000093|A-|15/05/2006|Madurai|Male|B.A.
+STU240094|Nandhini R|24REG0094|Commerce|II Year|B|nandhini.54@kgcas.com|9801000094|B-|11/02/2005|Trichy|Female|B.Com
+STU240095|Om A|24REG0095|Business Admin|III Year|C|om.55@kgcas.com|9801000095|O+|02/08/2004|Salem|Male|B.Com
+STU240096|Pavithra K|24REG0096|Civil Engineering|IV Year|D|pavithra.56@kgcas.com|9801000096|AB-|19/11/2003|Tiruppur|Female|B.E.
+STU240097|Quinn L|24REG0097|Electronics & Comm.|I Year|A|quinn.57@kgcas.com|9801000097|A+|05/01/2006|Erode|Female|B.E.
+STU240098|Ram M|24REG0098|Computer Science|II Year|B|ram.58@kgcas.com|9801000098|B+|17/04/2005|Vellore|Male|B.Tech
+STU240099|Sneha N|24REG0099|Information Technology|III Year|C|sneha.59@kgcas.com|9801000099|O-|23/09/2004|Thoothukudi|Female|B.Tech
+STU240100|Tarun S|24REG0100|Mechanical Engineering|IV Year|D|tarun.60@kgcas.com|9801010100|AB+|12/12/2003|Kanyakumari|Male|B.E.
+STU240101|Arun Kumar|24REG0101|Computer Science|I Year|A|arun.101@kgcas.com|9801000101|O+|15/03/2004|Chennai|Male|B.Tech
+STU240102|Bala Raja|24REG0102|Mechanical Engineering|II Year|B|bala.102@kgcas.com|9801000102|A+|22/07/2003|Coimbatore|Male|B.E.
+STU240103|Chitra Devi|24REG0103|Information Technology|III Year|C|chitra.103@kgcas.com|9801000103|B+|10/01/2002|Madurai|Female|B.Tech
+STU240104|Deepak Sri|24REG0104|Electrical & Electronics|IV Year|D|deepak.104@kgcas.com|9801000104|AB-|05/11/2003|Trichy|Male|B.E.
+STU240105|Eswar Bose|24REG0105|AI & Data Science|I Year|A|eswar.105@kgcas.com|9801000105|O-|30/03/2004|Salem|Male|B.Tech
+STU240106|Farhana Mary|24REG0106|Cyber Security|II Year|B|farhana.106@kgcas.com|9801000106|A-|12/07/2004|Tiruppur|Female|B.Tech
+STU240107|Ganesh Charan|24REG0107|Physics|III Year|C|ganesh.107@kgcas.com|9801000107|B-|18/02/2003|Erode|Male|B.Sc.
+STU240108|Harini Varma|24REG0108|Chemistry|IV Year|D|harini.108@kgcas.com|9801000108|AB+|25/12/2002|Vellore|Female|B.Sc.
+STU240109|Indran Vijay|24REG0109|Mathematics|I Year|A|indran.109@kgcas.com|9801000109|O+|14/09/2004|Thoothukudi|Male|B.Sc.
+STU240110|Janani Mani|24REG0110|English|II Year|B|janani.110@kgcas.com|9801000110|A+|07/04/2003|Kanyakumari|Female|B.A.
+STU240111|Karthik S|24REG0111|Tamil|III Year|C|karthik.111@kgcas.com|9801000111|B+|21/06/2004|Chennai|Male|B.A.
+STU240112|Lavanya P|24REG0112|Commerce|IV Year|D|lavanya.112@kgcas.com|9801000112|O-|30/10/2003|Coimbatore|Female|B.Com
+STU240113|Mani G|24REG0113|Business Admin|I Year|A|mani.113@kgcas.com|9801000113|AB-|15/05/2004|Madurai|Male|MBA
+STU240114|Nandhini V|24REG0114|Civil Engineering|II Year|B|nandhini.114@kgcas.com|9801000114|A-|11/02/2005|Trichy|Female|M.Tech
+STU240115|Om R|24REG0115|Electronics & Comm.|III Year|C|om.115@kgcas.com|9801000115|B-|02/08/2003|Salem|Male|MCA
+STU240116|Pavithra A|24REG0116|Computer Science|IV Year|D|pavithra.116@kgcas.com|9801000116|O+|19/11/2002|Tiruppur|Female|M.Sc.
+STU240117|Quinn K|24REG0117|Information Technology|I Year|A|quinn.117@kgcas.com|9801000117|A+|05/01/2005|Erode|Female|M.Com
+STU240118|Ram L|24REG0118|Mechanical Engineering|II Year|B|ram.118@kgcas.com|9801000118|B+|17/04/2004|Vellore|Male|M.A.
+STU240119|Sneha M|24REG0119|Electronics & Comm.|III Year|C|sneha.119@kgcas.com|9801000119|O-|23/09/2003|Thoothukudi|Female|B.E.
+STU240120|Tarun N|24REG0120|Computer Science|IV Year|D|tarun.120@kgcas.com|9801000120|AB+|12/12/2002|Kanyakumari|Male|B.Tech
+STU240121|Arun Raja|24REG0121|Mechanical Engineering|I Year|A|arun.121@kgcas.com|9801000121|A-|15/03/2005|Chennai|Male|B.E.
+STU240122|Bala Devi|24REG0122|Information Technology|II Year|B|bala.122@kgcas.com|9801000122|B-|22/07/2004|Coimbatore|Male|B.Tech
+STU240123|Chitra Sri|24REG0123|Electrical & Electronics|III Year|C|chitra.123@kgcas.com|9801000123|O+|10/01/2003|Madurai|Female|B.E.
+STU240124|Deepak Bose|24REG0124|AI & Data Science|IV Year|D|deepak.124@kgcas.com|9801000124|AB-|05/11/2002|Trichy|Male|B.Tech
+STU240125|Eswar Mary|24REG0125|Cyber Security|I Year|A|eswar.125@kgcas.com|9801000125|A+|30/03/2005|Salem|Male|B.Tech
+STU240126|Farhana Charan|24REG0126|Physics|II Year|B|farhana.126@kgcas.com|9801000126|B+|12/07/2005|Tiruppur|Female|B.Sc.
+STU240127|Ganesh Varma|24REG0127|Chemistry|III Year|C|ganesh.127@kgcas.com|9801000127|O-|18/02/2004|Erode|Male|B.Sc.
+STU240128|Harini Vijay|24REG0128|Mathematics|IV Year|D|harini.128@kgcas.com|9801000128|AB+|25/12/2003|Vellore|Female|B.Sc.
+STU240129|Indran Mani|24REG0129|English|I Year|A|indran.129@kgcas.com|9801000129|A-|14/09/2005|Thoothukudi|Male|B.A.
+STU240130|Janani S|24REG0130|Tamil|II Year|B|janani.130@kgcas.com|9801000130|B-|07/04/2004|Kanyakumari|Female|B.A.
+STU240131|Karthik P|24REG0131|Commerce|III Year|C|karthik.131@kgcas.com|9801000131|O+|21/06/2003|Chennai|Male|B.Com
+STU240132|Lavanya G|24REG0132|Business Admin|IV Year|D|lavanya.132@kgcas.com|9801000132|AB-|30/10/2002|Coimbatore|Female|B.Com
+STU240133|Mani V|24REG0133|Civil Engineering|I Year|A|mani.133@kgcas.com|9801000133|A+|15/05/2005|Madurai|Male|B.E.
+STU240134|Nandhini R|24REG0134|Electronics & Comm.|II Year|B|nandhini.134@kgcas.com|9801000134|B+|11/02/2005|Trichy|Female|B.E.
+STU240135|Om A|24REG0135|Computer Science|III Year|C|om.135@kgcas.com|9801000135|O-|02/08/2004|Salem|Male|B.Tech
+STU240136|Pavithra K|24REG0136|Information Technology|IV Year|D|pavithra.136@kgcas.com|9801000136|AB+|19/11/2003|Tiruppur|Female|B.Tech
+STU240137|Quinn L|24REG0137|Mechanical Engineering|I Year|A|quinn.137@kgcas.com|9801000137|A-|05/01/2006|Erode|Female|B.E.
+STU240138|Ram M|24REG0138|Electronics & Comm.|II Year|B|ram.138@kgcas.com|9801000138|B-|17/04/2005|Vellore|Male|B.E.
+STU240139|Sneha N|24REG0139|Computer Science|III Year|C|sneha.139@kgcas.com|9801000139|O+|23/09/2004|Thoothukudi|Female|B.Tech
+STU240140|Tarun S|24REG0140|Information Technology|IV Year|D|tarun.140@kgcas.com|9801000140|AB-|12/12/2003|Kanyakumari|Male|B.Tech
+STU240141|Arun Devi|24REG0141|Electrical & Electronics|I Year|A|arun.141@kgcas.com|9801000141|A+|15/03/2005|Chennai|Male|B.E.
+STU240142|Bala Sri|24REG0142|AI & Data Science|II Year|B|bala.142@kgcas.com|9801000142|B+|22/07/2005|Coimbatore|Male|B.Tech
+STU240143|Chitra Bose|24REG0143|Cyber Security|III Year|C|chitra.143@kgcas.com|9801000143|O-|10/01/2004|Madurai|Female|B.Tech
+STU240144|Deepak Mary|24REG0144|Physics|IV Year|D|deepak.144@kgcas.com|9801000144|AB+|05/11/2003|Trichy|Male|B.Sc.
+STU240145|Eswar Charan|24REG0145|Chemistry|I Year|A|eswar.145@kgcas.com|9801000145|A-|30/03/2006|Salem|Male|B.Sc.
+STU240146|Farhana Varma|24REG0146|Mathematics|II Year|B|farhana.146@kgcas.com|9801000146|B-|12/07/2005|Tiruppur|Female|B.Sc.
+STU240147|Ganesh Vijay|24REG0147|English|III Year|C|ganesh.147@kgcas.com|9801000147|O+|18/02/2004|Erode|Male|B.A.
+STU240148|Harini Mani|24REG0148|Tamil|IV Year|D|harini.148@kgcas.com|9801000148|AB-|25/12/2003|Vellore|Female|B.A.
+STU240149|Indran S|24REG0149|Commerce|I Year|A|indran.149@kgcas.com|9801000149|A+|14/09/2006|Thoothukudi|Male|B.Com
+STU240150|Janani S|24REG0150|Business Admin|II Year|B|janani.150@kgcas.com|9801000150|B+|07/04/2005|Kanyakumari|Female|B.Com
+STU240151|Karthik P|24REG0151|Civil Engineering|III Year|C|karthik.151@kgcas.com|9801000151|O-|21/06/2004|Chennai|Male|B.E.
+STU240152|Lavanya G|24REG0152|Electronics & Comm.|IV Year|D|lavanya.152@kgcas.com|9801000152|AB+|30/10/2003|Coimbatore|Female|B.E.
+STU240153|Mani V|24REG0153|Computer Science|I Year|A|mani.153@kgcas.com|9801000153|A-|15/05/2006|Madurai|Male|B.Tech
+STU240154|Nandhini R|24REG0154|Information Technology|II Year|B|nandhini.154@kgcas.com|9801000154|B-|11/02/2005|Trichy|Female|B.Tech
+STU240155|Om A|24REG0155|Mechanical Engineering|III Year|C|om.155@kgcas.com|9801000155|O+|02/08/2004|Salem|Male|B.E.
+STU240156|Pavithra K|24REG0156|Electrical & Electronics|IV Year|D|pavithra.156@kgcas.com|9801000156|AB-|19/11/2003|Tiruppur|Female|B.E.
+STU240157|Quinn L|24REG0157|AI & Data Science|I Year|A|quinn.157@kgcas.com|9801000157|A+|05/01/2006|Erode|Female|B.Tech
+STU240158|Ram M|24REG0158|Cyber Security|II Year|B|ram.158@kgcas.com|9801000158|B+|17/04/2005|Vellore|Male|B.Tech
+STU240159|Sneha N|24REG0159|Physics|III Year|C|sneha.159@kgcas.com|9801000159|O-|23/09/2004|Thoothukudi|Female|B.Sc.
+STU240160|Tarun S|24REG0160|Chemistry|IV Year|D|tarun.160@kgcas.com|9801000160|AB+|12/12/2003|Kanyakumari|Male|B.Sc.
+STU240161|Arun Devi|24REG0161|Mathematics|I Year|A|arun.161@kgcas.com|9801000161|A-|15/03/2006|Chennai|Male|B.Sc.
+STU240162|Bala Sri|24REG0162|English|II Year|B|bala.162@kgcas.com|9801000162|B-|22/07/2005|Coimbatore|Male|B.A.
+STU240163|Chitra Bose|24REG0163|Tamil|III Year|C|chitra.163@kgcas.com|9801000163|O+|10/01/2004|Madurai|Female|B.A.
+STU240164|Deepak Mary|24REG0164|Commerce|IV Year|D|deepak.164@kgcas.com|9801000164|AB-|05/11/2003|Trichy|Male|B.Com
+STU240165|Eswar Charan|24REG0165|Business Admin|I Year|A|eswar.165@kgcas.com|9801000165|A+|30/03/2006|Salem|Male|B.Com
+STU240166|Farhana Varma|24REG0166|Civil Engineering|II Year|B|farhana.166@kgcas.com|9801000166|B+|12/07/2005|Tiruppur|Female|B.E.
+STU240167|Ganesh Vijay|24REG0167|Electronics & Comm.|III Year|C|ganesh.167@kgcas.com|9801000167|O-|18/02/2004|Erode|Male|B.E.
+STU240168|Harini Mani|24REG0168|Computer Science|IV Year|D|harini.168@kgcas.com|9801000168|AB+|25/12/2003|Vellore|Female|B.Tech
+STU240169|Indran S|24REG0169|Information Technology|I Year|A|indran.169@kgcas.com|9801000169|A-|14/09/2006|Thoothukudi|Male|B.Tech
+STU240170|Janani S|24REG0170|Mechanical Engineering|II Year|B|janani.170@kgcas.com|9801000170|B-|07/04/2005|Kanyakumari|Female|B.E.
+STU240171|Karthik P|24REG0171|Electrical & Electronics|III Year|C|karthik.171@kgcas.com|9801000171|O+|21/06/2004|Chennai|Male|B.E.
+STU240172|Lavanya G|24REG0172|AI & Data Science|IV Year|D|lavanya.172@kgcas.com|9801000172|AB-|30/10/2003|Coimbatore|Female|B.Tech
+STU240173|Mani V|24REG0173|Cyber Security|I Year|A|mani.173@kgcas.com|9801000173|A+|15/05/2006|Madurai|Male|B.Tech
+STU240174|Nandhini R|24REG0174|Physics|II Year|B|nandhini.174@kgcas.com|9801000174|B+|11/02/2005|Trichy|Female|B.Sc.
+STU240175|Om A|24REG0175|Chemistry|III Year|C|om.175@kgcas.com|9801000175|O-|02/08/2004|Salem|Male|B.Sc.
+STU240176|Pavithra K|24REG0176|Mathematics|IV Year|D|pavithra.176@kgcas.com|9801000176|AB+|19/11/2003|Tiruppur|Female|B.Sc.
+STU240177|Quinn L|24REG0177|English|I Year|A|quinn.177@kgcas.com|9801000177|A-|05/01/2006|Erode|Female|B.A.
+STU240178|Ram M|24REG0178|Tamil|II Year|B|ram.178@kgcas.com|9801000178|B-|17/04/2005|Vellore|Male|B.A.
+STU240179|Sneha N|24REG0179|Commerce|III Year|C|sneha.179@kgcas.com|9801000179|O+|23/09/2004|Thoothukudi|Female|B.Com
+STU240180|Tarun S|24REG0180|Business Admin|IV Year|D|tarun.180@kgcas.com|9801000180|AB-|12/12/2003|Kanyakumari|Male|B.Com
+STU240181|Arun Devi|24REG0181|Civil Engineering|I Year|A|arun.181@kgcas.com|9801000181|A+|15/03/2006|Chennai|Male|B.E.
+STU240182|Bala Sri|24REG0182|Electronics & Comm.|II Year|B|bala.182@kgcas.com|9801000182|B+|22/07/2005|Coimbatore|Male|B.E.
+STU240183|Chitra Bose|24REG0183|Computer Science|III Year|C|chitra.183@kgcas.com|9801000183|O-|10/01/2004|Madurai|Female|B.Tech
+STU240184|Deepak Mary|24REG0184|Information Technology|IV Year|D|deepak.184@kgcas.com|9801000184|AB+|05/11/2003|Trichy|Male|B.Tech
+STU240185|Eswar Charan|24REG0185|Mechanical Engineering|I Year|A|eswar.185@kgcas.com|9801000185|A-|30/03/2006|Salem|Male|B.E.
+STU240186|Farhana Varma|24REG0186|Electrical & Electronics|II Year|B|farhana.186@kgcas.com|9801000186|B-|12/07/2005|Tiruppur|Female|B.E.
+STU240187|Ganesh Vijay|24REG0187|AI & Data Science|III Year|C|ganesh.187@kgcas.com|9801000187|O+|18/02/2004|Erode|Male|B.Tech
+STU240188|Harini Mani|24REG0188|Cyber Security|IV Year|D|harini.188@kgcas.com|9801000188|AB-|25/12/2003|Vellore|Female|B.Tech
+STU240189|Indran S|24REG0189|Physics|I Year|A|indran.189@kgcas.com|9801000189|A+|14/09/2006|Thoothukudi|Male|B.Sc.
+STU240190|Janani S|24REG0190|Chemistry|II Year|B|janani.190@kgcas.com|9801000190|B+|07/04/2005|Kanyakumari|Female|B.Sc.
+STU240191|Karthik P|24REG0191|Mathematics|III Year|C|karthik.191@kgcas.com|9801000191|O-|21/06/2004|Chennai|Male|B.Sc.
+STU240192|Lavanya G|24REG0192|English|IV Year|D|lavanya.192@kgcas.com|9801000192|AB+|30/10/2003|Coimbatore|Female|B.A.
+STU240193|Mani V|24REG0193|Tamil|I Year|A|mani.193@kgcas.com|9801000193|A-|15/05/2006|Madurai|Male|B.A.
+STU240194|Nandhini R|24REG0194|Commerce|II Year|B|nandhini.194@kgcas.com|9801000194|B-|11/02/2005|Trichy|Female|B.Com
+STU240195|Om A|24REG0195|Business Admin|III Year|C|om.195@kgcas.com|9801000195|O+|02/08/2004|Salem|Male|B.Com
+STU240196|Pavithra K|24REG0196|Civil Engineering|IV Year|D|pavithra.196@kgcas.com|9801000196|AB-|19/11/2003|Tiruppur|Female|B.E.
+STU240197|Quinn L|24REG0197|Electronics & Comm.|I Year|A|quinn.197@kgcas.com|9801000197|A+|05/01/2006|Erode|Female|B.E.
+STU240198|Ram M|24REG0198|Computer Science|II Year|B|ram.198@kgcas.com|9801000198|B+|17/04/2005|Vellore|Male|B.Tech
+STU240199|Sneha N|24REG0199|Information Technology|III Year|C|sneha.199@kgcas.com|9801000199|O-|23/09/2004|Thoothukudi|Female|B.Tech
+COM241200|Ashvanth P S|25BCS010|Computer Science|I Year|A|25bcs010@kgcas.com|1234567890|O+|08/09/2007||Male|B.Sc.
+STU240201|Radha Krishnan|24REG0201|Cyber Security|III Year|C|radha.201@kgcas.com|9837496134|B+|25/11/2003|Sivakasi|Female|B.Tech
+STU240202|Gayathri Mehta|24REG0202|Cyber Security|IV Year|A|gayathri.202@kgcas.com|9835510137|O-|27/02/2005|Ariyalur|Female|B.Tech
+STU240203|Raghu Thevar|24REG0203|Information Technology|I Year|D|raghu.203@kgcas.com|9831239090|O-|12/03/2003|Trichy|Male|B.E.
+STU240204|Abinaya Krishnan|24REG0204|Cyber Security|III Year|B|abinaya.204@kgcas.com|9813060214|B-|01/08/2001|Salem|Female|B.Tech
+STU240205|Balaji Chand|24REG0205|AI & Data Science|IV Year|D|balaji.205@kgcas.com|9888307117|AB-|28/06/2004|Thanjavur|Male|B.E.
+STU240206|Vishal Velu|24REG0206|Information Technology|II Year|D|vishal.206@kgcas.com|9823748594|B-|10/11/2002|Erode|Male|MCA
+STU240207|Chandra Subramanian|24REG0207|Commerce|IV Year|C|chandra.207@kgcas.com|9834244880|A-|28/07/2002|Salem|Male|B.Com
+STU240208|Gayathri Chelvan|24REG0208|Commerce|IV Year|D|gayathri.208@kgcas.com|9881481332|AB-|27/06/2004|Dharmapuri|Female|B.Com
+STU240209|Yoga Thevar|24REG0209|Electronics & Comm.|IV Year|A|yoga.209@kgcas.com|9827844448|AB-|20/06/2002|Nagapattinam|Female|B.Tech
+STU240210|Kanimozhi Chelvan|24REG0210|English|II Year|A|kanimozhi.210@kgcas.com|9836470964|O-|08/03/2005|Ariyalur|Female|B.A.
+STU240211|Anil Ganesan|24REG0211|Commerce|IV Year|B|anil.211@kgcas.com|9855036651|B+|26/02/2001|Tirunelveli|Male|M.Com
+STU240212|Iswarya Raman|24REG0212|Electronics & Comm.|III Year|C|iswarya.212@kgcas.com|9857546167|AB+|15/10/2001|Perambalur|Female|B.Tech
+STU240213|Chandru Nair|24REG0213|Tamil|III Year|A|chandru.213@kgcas.com|9880098031|A-|04/02/2006|Kanchipuram|Male|M.A.
+STU240214|Yoga Sekar|24REG0214|Computer Science|IV Year|D|yoga.214@kgcas.com|9878789075|AB+|06/09/2003|Krishnagiri|Female|B.Tech
+STU240215|Suganya Reddy|24REG0215|Business Admin|II Year|C|suganya.215@kgcas.com|9816582774|AB+|21/01/2004|Krishnagiri|Female|MBA
+STU240216|Ezhil Moorthy|24REG0216|Electrical & Electronics|II Year|D|ezhil.216@kgcas.com|9854459626|AB-|23/03/2004|Virudhunagar|Male|B.Tech
+STU240217|Feroz Kumar|24REG0217|Computer Science|III Year|A|feroz.217@kgcas.com|9842669747|A-|24/11/2002|Erode|Male|B.E.
+STU240218|Jaya Raman|24REG0218|Mathematics|II Year|C|jaya.218@kgcas.com|9867374294|O+|02/06/2002|Dindigul|Female|M.Sc.
+STU240219|Tharun Mani|24REG0219|Computer Science|IV Year|D|tharun.219@kgcas.com|9852033151|A-|23/03/2003|Pudukkottai|Male|B.E.
+STU240220|Deepan Rangan|24REG0220|Chemistry|I Year|A|deepan.220@kgcas.com|9848838063|AB-|12/01/2005|Thoothukudi|Male|B.Sc.
+STU240221|Kishore Patel|24REG0221|Tamil|I Year|C|kishore.221@kgcas.com|9833555217|AB+|05/01/2003|Tirunelveli|Male|B.A.
+STU240222|Dhanalakshmi Iyer|24REG0222|Mathematics|I Year|C|dhanalakshmi.222@kgcas.com|9897779311|O+|27/11/2006|Dindigul|Female|M.Sc.
+STU240223|Dharan Nath|24REG0223|Business Admin|I Year|C|dharan.223@kgcas.com|9817401085|A+|19/11/2003|Pudukkottai|Male|B.Com
+STU240224|Yamini Vel|24REG0224|Business Admin|IV Year|D|yamini.224@kgcas.com|9880561596|O+|20/09/2001|Kumbakonam|Female|B.Com
+STU240225|Aditya Vel|24REG0225|English|IV Year|B|aditya.225@kgcas.com|9820587726|AB+|15/09/2006|Dharmapuri|Male|B.A.
+STU240226|Vijay Vel|24REG0226|English|III Year|D|vijay.226@kgcas.com|9863024430|B+|06/09/2002|Trichy|Male|M.A.
+STU240227|Gokul Chand|24REG0227|English|I Year|D|gokul.227@kgcas.com|9815056568|A-|24/12/2003|Vellore|Male|B.A.
+STU240228|Amudha Narayanan|24REG0228|Commerce|I Year|A|amudha.228@kgcas.com|9887700157|B-|21/11/2004|Pollachi|Female|B.Com
+STU240229|Keerthi Velu|24REG0229|Electronics & Comm.|III Year|D|keerthi.229@kgcas.com|9828981871|AB+|02/08/2002|Perambalur|Female|B.Tech
+STU240230|Saranya Devi|24REG0230|Electrical & Electronics|I Year|D|saranya.230@kgcas.com|9872659502|B-|20/03/2002|Nagapattinam|Female|B.Tech
+STU240231|Vighnesh Nair|24REG0231|Physics|IV Year|B|vighnesh.231@kgcas.com|9889248956|A+|18/05/2004|Namakkal|Male|B.Sc.
+STU240232|Jayant Devi|24REG0232|Commerce|IV Year|C|jayant.232@kgcas.com|9882286949|B-|19/01/2006|Mayiladuthurai|Male|B.Com
+STU240233|Jayant Nair|24REG0233|Physics|III Year|D|jayant.233@kgcas.com|9811390614|B-|22/04/2003|Nagapattinam|Male|B.Sc.
+STU240234|Ravi Shanmugam|24REG0234|Mathematics|I Year|C|ravi.234@kgcas.com|9887654736|B-|19/09/2004|Mayiladuthurai|Male|M.Sc.
+STU240235|Iswarya Muthu|24REG0235|Mathematics|II Year|B|iswarya.235@kgcas.com|9886286195|O+|07/12/2001|Coimbatore|Female|B.Sc.
+STU240236|Rajesh Rao|24REG0236|Commerce|I Year|D|rajesh.236@kgcas.com|9822263307|B-|19/01/2006|Vellore|Male|M.Com
+STU240237|Gowri Selvan|24REG0237|AI & Data Science|IV Year|D|gowri.237@kgcas.com|9842118389|B-|16/07/2004|Kanchipuram|Female|B.E.
+STU240238|Indira Vel|24REG0238|Information Technology|III Year|B|indira.238@kgcas.com|9823008182|A-|26/12/2003|Perambalur|Female|B.E.
+STU240239|Gomathi Kannan|24REG0239|Mathematics|II Year|D|gomathi.239@kgcas.com|9887703990|O+|14/03/2001|Erode|Female|M.Sc.
+STU240240|Lavanya Gupta|24REG0240|Electrical & Electronics|II Year|A|lavanya.240@kgcas.com|9843460817|O+|14/03/2006|Dindigul|Female|B.Tech
+STU240241|Ezhilarasi Iyengar|24REG0241|AI & Data Science|III Year|D|ezhilarasi.241@kgcas.com|9828075206|AB-|20/12/2006|Dharmapuri|Female|B.E.
+STU240242|Eswari Swamy|24REG0242|Physics|II Year|C|eswari.242@kgcas.com|9896012385|A-|04/07/2005|Pollachi|Female|B.Sc.
+STU240243|Vighnesh Swamy|24REG0243|AI & Data Science|III Year|C|vighnesh.243@kgcas.com|9847249388|A-|24/03/2004|Krishnagiri|Male|B.Tech
+STU240244|Suresh Shanmugam|24REG0244|Commerce|I Year|B|suresh.244@kgcas.com|9888029291|O-|02/02/2003|Tirunelveli|Male|M.Com
+STU240245|Tara Bose|24REG0245|Chemistry|III Year|B|tara.245@kgcas.com|9873644019|O-|04/09/2001|Tirunelveli|Female|B.Sc.
+STU240246|Tara Subramanian|24REG0246|Electronics & Comm.|I Year|B|tara.246@kgcas.com|9832795736|B-|04/09/2003|Kumbakonam|Female|B.Tech
+STU240247|Kavin Mehta|24REG0247|Physics|IV Year|B|kavin.247@kgcas.com|9811780059|O+|03/03/2001|Ariyalur|Male|M.Sc.
+STU240248|Pavan Krishnan|24REG0248|Mathematics|II Year|A|pavan.248@kgcas.com|9841655065|B-|16/02/2003|Dindigul|Male|M.Sc.
+STU240249|Anish Selvan|24REG0249|Tamil|II Year|C|anish.249@kgcas.com|9844421878|O+|15/10/2005|Salem|Male|M.A.
+STU240250|Sakthi Chandra|24REG0250|Chemistry|III Year|A|sakthi.250@kgcas.com|9839064560|A+|03/08/2001|Tirunelveli|Female|B.Sc.
+STU240251|Vidya Murugan|24REG0251|Civil Engineering|II Year|B|vidya.251@kgcas.com|9815829996|AB-|04/03/2001|Madurai|Female|M.E.
+STU240252|Elango Narayanan|24REG0252|Commerce|I Year|D|elango.252@kgcas.com|9886467735|AB+|27/08/2003|Salem|Male|B.Com
+STU240253|Deva Muthu|24REG0253|English|II Year|D|deva.253@kgcas.com|9810776746|B-|09/05/2001|Ooty|Male|B.A.
+STU240254|Kavitha Varma|24REG0254|Business Admin|II Year|A|kavitha.254@kgcas.com|9847634083|AB-|01/05/2001|Virudhunagar|Female|MBA
+STU240255|Jayasree Reddy|24REG0255|Electrical & Electronics|III Year|C|jayasree.255@kgcas.com|9879160456|A+|11/04/2005|Ooty|Female|B.Tech
+STU240256|Udhay Swamy|24REG0256|Physics|III Year|B|udhay.256@kgcas.com|9835347840|O+|10/06/2003|Trichy|Male|M.Sc.
+STU240257|Sumathi Nair|24REG0257|Information Technology|I Year|B|sumathi.257@kgcas.com|9858565434|O-|13/07/2003|Tiruppur|Female|B.Tech
+STU240258|Akash Kannan|24REG0258|Cyber Security|III Year|B|akash.258@kgcas.com|9833111627|AB+|02/08/2004|Nagapattinam|Male|B.Tech
+STU240259|Durga Krishnan|24REG0259|Physics|IV Year|B|durga.259@kgcas.com|9837605174|B-|11/01/2001|Virudhunagar|Female|M.Sc.
+STU240260|Riya Mani|24REG0260|Mathematics|IV Year|D|riya.260@kgcas.com|9861328826|AB+|06/09/2001|Madurai|Female|B.Sc.
+STU240261|Eswari Pandian|24REG0261|Chemistry|III Year|D|eswari.261@kgcas.com|9811767473|A+|16/06/2004|Dharmapuri|Female|B.Sc.
+STU240262|Lakshmi Selvan|24REG0262|Mechanical Engineering|III Year|C|lakshmi.262@kgcas.com|9878153681|B+|11/12/2001|Madurai|Female|M.E.
+STU240263|Devi Sundaram|24REG0263|Mathematics|III Year|B|devi.263@kgcas.com|9869613922|A-|20/09/2003|Madurai|Female|B.Sc.
+STU240264|Preethi Muthu|24REG0264|Information Technology|III Year|C|preethi.264@kgcas.com|9859803931|O+|23/10/2002|Ariyalur|Female|B.Tech
+STU240265|Udhay Thevar|24REG0265|Physics|I Year|C|udhay.265@kgcas.com|9816790758|AB+|21/09/2003|Kanchipuram|Male|M.Sc.
+STU240266|Latha Prasad|24REG0266|Physics|IV Year|B|latha.266@kgcas.com|9839643000|B+|05/04/2004|Nagapattinam|Female|M.Sc.
+STU240267|Harikrishnan Rangan|24REG0267|Business Admin|III Year|B|harikrishnan.267@kgcas.com|9812056719|O+|06/12/2003|Thoothukudi|Male|B.Com
+STU240268|Ravi Patel|24REG0268|Computer Science|I Year|C|ravi.268@kgcas.com|9861989260|B+|14/02/2005|Salem|Male|B.E.
+STU240269|Kavin Sekar|24REG0269|Physics|III Year|A|kavin.269@kgcas.com|9886028985|B+|25/09/2005|Kumbakonam|Male|M.Sc.
+STU240270|Sriram Kumar|24REG0270|Commerce|IV Year|D|sriram.270@kgcas.com|9889802552|A+|05/02/2005|Karur|Male|M.Com
+STU240271|Jayasree Moorthy|24REG0271|Cyber Security|IV Year|D|jayasree.271@kgcas.com|9898133786|AB+|22/02/2002|Madurai|Female|B.E.
+STU240272|Riya Varma|24REG0272|Chemistry|III Year|C|riya.272@kgcas.com|9842518717|A+|02/03/2002|Ooty|Female|M.Sc.
+STU240273|Divya Arasu|24REG0273|Electronics & Comm.|II Year|B|divya.273@kgcas.com|9896670506|B-|09/04/2003|Mayiladuthurai|Female|B.Tech
+STU240274|Feroz Pandian|24REG0274|Information Technology|II Year|C|feroz.274@kgcas.com|9811471855|A+|26/04/2006|Karur|Male|B.E.
+STU240275|Lavanya Raman|24REG0275|Civil Engineering|III Year|C|lavanya.275@kgcas.com|9836444354|B+|15/11/2004|Dindigul|Female|M.E.
+STU240276|Mohana Varma|24REG0276|Physics|I Year|B|mohana.276@kgcas.com|9836668659|B-|27/09/2005|Trichy|Female|B.Sc.
+STU240277|Pranav Swamy|24REG0277|Civil Engineering|II Year|A|pranav.277@kgcas.com|9853501152|A-|28/12/2006|Vellore|Male|B.E.
+STU240278|Prakash Narayanan|24REG0278|Commerce|II Year|D|prakash.278@kgcas.com|9819691768|A+|12/08/2001|Theni|Male|B.Com
+STU240279|Sathish Arasu|24REG0279|Chemistry|I Year|B|sathish.279@kgcas.com|9858147370|A+|20/04/2005|Dindigul|Male|M.Sc.
+STU240280|Sarath Gupta|24REG0280|Information Technology|I Year|B|sarath.280@kgcas.com|9851855103|AB-|09/11/2006|Cuddalore|Male|MCA
+STU240281|Sarath Iyengar|24REG0281|AI & Data Science|IV Year|B|sarath.281@kgcas.com|9892107647|O-|05/09/2004|Trichy|Male|B.E.
+STU240282|Tara Raman|24REG0282|Business Admin|III Year|A|tara.282@kgcas.com|9829695340|B-|08/05/2004|Kanchipuram|Female|B.Com
+STU240283|Pradeep Shanmugam|24REG0283|Electrical & Electronics|I Year|B|pradeep.283@kgcas.com|9880888794|B-|15/01/2006|Thoothukudi|Male|B.Tech
+STU240284|Sangeetha Pillai|24REG0284|Electrical & Electronics|I Year|D|sangeetha.284@kgcas.com|9817491940|AB-|22/10/2001|Perambalur|Female|B.E.
+STU240285|Gokul Sundaram|24REG0285|Commerce|III Year|C|gokul.285@kgcas.com|9890847535|AB+|15/03/2004|Tiruvarur|Male|M.Com
+STU240286|Fathima Das|24REG0286|Chemistry|I Year|B|fathima.286@kgcas.com|9820048919|A+|16/02/2003|Vellore|Female|B.Sc.
+STU240287|Balaji Babu|24REG0287|Business Admin|III Year|D|balaji.287@kgcas.com|9871534252|O-|16/09/2003|Ooty|Male|MBA
+STU240288|Thiru Reddy|24REG0288|Computer Science|I Year|C|thiru.288@kgcas.com|9874603564|A+|03/04/2003|Villupuram|Male|B.E.
+STU240289|Abhinav Kumar|24REG0289|Cyber Security|I Year|B|abhinav.289@kgcas.com|9888715644|AB-|19/12/2002|Virudhunagar|Male|B.E.
+STU240290|Fathima Singh|24REG0290|Mathematics|III Year|C|fathima.290@kgcas.com|9870196854|A-|07/03/2001|Tirunelveli|Female|M.Sc.
+STU240291|Dharan Raj|24REG0291|English|II Year|A|dharan.291@kgcas.com|9899639401|O+|21/05/2001|Chennai|Male|B.A.
+STU240292|Bharathi Nair|24REG0292|Chemistry|I Year|D|bharathi.292@kgcas.com|9878329177|B-|09/01/2006|Dindigul|Female|B.Sc.
+STU240293|Chandru Gopal|24REG0293|Physics|II Year|A|chandru.293@kgcas.com|9826326730|A-|27/11/2003|Kanchipuram|Male|M.Sc.
+STU240294|Mythili Pandiyan|24REG0294|English|I Year|C|mythili.294@kgcas.com|9866997409|A-|17/06/2006|Kumbakonam|Female|M.A.
+STU240295|Janani Thevar|24REG0295|Mechanical Engineering|III Year|C|janani.295@kgcas.com|9827851401|B-|05/08/2001|Trichy|Female|M.E.
+STU240296|Chitra Subramanian|24REG0296|Mechanical Engineering|III Year|A|chitra.296@kgcas.com|9817914080|B+|18/06/2001|Pudukkottai|Female|B.E.
+STU240297|Balaji Selvan|24REG0297|Computer Science|I Year|C|balaji.297@kgcas.com|9897556628|A-|25/02/2002|Krishnagiri|Male|B.Tech
+STU240298|Ashok Selvan|24REG0298|English|IV Year|D|ashok.298@kgcas.com|9834041831|A+|18/08/2004|Ooty|Male|B.A.
+STU240299|Kavin Chandra|24REG0299|Commerce|II Year|C|kavin.299@kgcas.com|9814251428|AB-|05/04/2005|Thanjavur|Male|B.Com
+STU240300|Nirmal Gopal|24REG0300|Civil Engineering|III Year|B|nirmal.300@kgcas.com|9825846836|AB+|28/08/2006|Kanchipuram|Male|M.E.
+STU240301|Sakthi Chand|24REG0301|Business Admin|II Year|D|sakthi.301@kgcas.com|9899018710|AB-|01/06/2002|Villupuram|Female|MBA
+STU240302|Anand Pandiyan|24REG0302|Physics|III Year|A|anand.302@kgcas.com|9847138230|O+|17/08/2001|Tiruppur|Male|B.Sc.
+STU240303|Kirthana Gupta|24REG0303|AI & Data Science|III Year|B|kirthana.303@kgcas.com|9853020159|O-|19/11/2005|Perambalur|Female|B.E.
+STU240304|Janani Sundaram|24REG0304|English|II Year|D|janani.304@kgcas.com|9857273268|O+|21/07/2006|Ariyalur|Female|M.A.
+STU240305|Chitra Das|24REG0305|Physics|III Year|B|chitra.305@kgcas.com|9825283699|O-|26/04/2006|Tiruvarur|Female|M.Sc.
+STU240306|Sangeetha Pandiyan|24REG0306|Chemistry|III Year|D|sangeetha.306@kgcas.com|9881573145|AB-|17/04/2005|Cuddalore|Female|B.Sc.
+STU240307|Feroz Devi|24REG0307|AI & Data Science|I Year|B|feroz.307@kgcas.com|9843551059|B-|11/02/2001|Dindigul|Male|B.E.
+STU240308|Shobha Velu|24REG0308|Commerce|III Year|C|shobha.308@kgcas.com|9818651210|AB+|24/06/2004|Pudukkottai|Female|B.Com
+STU240309|Arjun Rangan|24REG0309|Mechanical Engineering|III Year|D|arjun.309@kgcas.com|9899893886|AB-|14/06/2001|Ramanathapuram|Male|M.E.
+STU240310|Kala Ganesan|24REG0310|Mechanical Engineering|II Year|A|kala.310@kgcas.com|9863645442|AB+|14/11/2005|Tirunelveli|Female|B.E.
+STU240311|Mahesh Nath|24REG0311|Electrical & Electronics|III Year|B|mahesh.311@kgcas.com|9865695807|B+|15/01/2003|Tiruppur|Male|B.Tech
+STU240312|Tharun Rao|24REG0312|Computer Science|IV Year|A|tharun.312@kgcas.com|9871361950|B-|02/06/2001|Karur|Male|B.Tech
+STU240313|Tara Narayanan|24REG0313|Electronics & Comm.|I Year|B|tara.313@kgcas.com|9849435547|A-|24/07/2001|Erode|Female|B.Tech
+STU240314|Selvi Pandiyan|24REG0314|Tamil|IV Year|A|selvi.314@kgcas.com|9888504792|A+|27/03/2004|Nagapattinam|Female|M.A.
+STU240315|Nithish Prasad|24REG0315|AI & Data Science|I Year|D|nithish.315@kgcas.com|9812860043|O-|24/12/2005|Ariyalur|Male|B.Tech
+STU240316|Gowri Raja|24REG0316|AI & Data Science|IV Year|D|gowri.316@kgcas.com|9850441580|O-|25/09/2006|Ooty|Female|B.E.
+STU240317|Sachin Nair|24REG0317|Civil Engineering|IV Year|A|sachin.317@kgcas.com|9820639367|B-|08/11/2004|Cuddalore|Male|M.E.
+STU240318|Tharun Patel|24REG0318|Mechanical Engineering|II Year|B|tharun.318@kgcas.com|9868333299|A+|04/10/2002|Tiruvarur|Male|M.E.
+STU240319|Hemalatha Iyengar|24REG0319|Physics|I Year|D|hemalatha.319@kgcas.com|9850048752|O-|21/03/2005|Theni|Female|B.Sc.
+STU240320|Padma Subramanian|24REG0320|Commerce|III Year|D|padma.320@kgcas.com|9854131291|O-|10/04/2006|Dharmapuri|Female|B.Com
+STU240321|Gomathi Chand|24REG0321|Computer Science|I Year|C|gomathi.321@kgcas.com|9893124355|AB-|01/10/2002|Ooty|Female|B.E.
+STU240322|Lohith Babu|24REG0322|Business Admin|I Year|B|lohith.322@kgcas.com|9898092972|AB-|26/11/2002|Cuddalore|Male|B.Com
+STU240323|Madan Muthu|24REG0323|English|III Year|B|madan.323@kgcas.com|9824835668|B+|27/09/2004|Hosur|Male|M.A.
+STU240324|Preethi Varma|24REG0324|English|I Year|B|preethi.324@kgcas.com|9890075300|B+|04/07/2001|Thanjavur|Female|B.A.
+STU240325|Elakiya Bose|24REG0325|AI & Data Science|IV Year|C|elakiya.325@kgcas.com|9899678881|AB-|25/03/2003|Theni|Female|B.E.
+STU240326|Mohana Iyengar|24REG0326|English|III Year|B|mohana.326@kgcas.com|9815959242|B-|11/02/2004|Tiruvarur|Female|M.A.
+STU240327|Radha Vel|24REG0327|Information Technology|III Year|B|radha.327@kgcas.com|9898822473|B+|15/12/2005|Vellore|Female|B.Tech
+STU240328|Jayasree Iyengar|24REG0328|Tamil|II Year|B|jayasree.328@kgcas.com|9816503620|O-|15/12/2004|Kanchipuram|Female|B.A.
+STU240329|Chandru Raj|24REG0329|Commerce|IV Year|B|chandru.329@kgcas.com|9888227883|A+|15/03/2001|Vellore|Male|M.Com
+STU240330|Geetha Gopal|24REG0330|AI & Data Science|II Year|A|geetha.330@kgcas.com|9855966054|AB+|15/11/2002|Kumbakonam|Female|B.Tech
+STU240331|Harikrishnan Shanmugam|24REG0331|Chemistry|I Year|D|harikrishnan.331@kgcas.com|9890488289|A-|20/11/2005|Dindigul|Male|M.Sc.
+STU240332|Harikrishnan Nair|24REG0332|Cyber Security|III Year|C|harikrishnan.332@kgcas.com|9844497814|O+|11/01/2002|Thoothukudi|Male|B.Tech
+STU240333|Padma Chandra|24REG0333|Mechanical Engineering|III Year|C|padma.333@kgcas.com|9868687974|AB-|28/03/2006|Vellore|Female|B.E.
+STU240334|Feroz Ganesan|24REG0334|Physics|I Year|B|feroz.334@kgcas.com|9881471452|O+|23/09/2001|Tiruppur|Male|B.Sc.
+STU240335|Rahul Singh|24REG0335|Electronics & Comm.|IV Year|D|rahul.335@kgcas.com|9869547872|AB-|23/10/2001|Trichy|Male|B.Tech
+STU240336|Chandru Gopal|24REG0336|AI & Data Science|IV Year|C|chandru.336@kgcas.com|9837168462|A+|01/09/2002|Trichy|Male|B.Tech
+STU240337|Madhan Venkatesh|24REG0337|Commerce|II Year|B|madhan.337@kgcas.com|9838913432|AB+|09/01/2006|Ooty|Male|B.Com
+STU240338|Balaji Nath|24REG0338|Chemistry|II Year|D|balaji.338@kgcas.com|9851110636|O+|23/02/2005|Ariyalur|Male|B.Sc.
+STU240339|Varalakshmi Iyengar|24REG0339|Mechanical Engineering|IV Year|B|varalakshmi.339@kgcas.com|9819158792|B-|22/05/2004|Ariyalur|Female|B.E.
+STU240340|Aishwarya Muthu|24REG0340|Business Admin|IV Year|D|aishwarya.340@kgcas.com|9849689119|O-|14/01/2002|Nagercoil|Female|B.Com
+STU240341|Yoga Arasu|24REG0341|Electrical & Electronics|I Year|B|yoga.341@kgcas.com|9895156898|O+|01/03/2005|Kanchipuram|Female|B.Tech
+STU240342|Keerthi Chelvan|24REG0342|Mathematics|II Year|D|keerthi.342@kgcas.com|9897588404|A+|06/06/2001|Ramanathapuram|Female|B.Sc.
+STU240343|Siva Reddy|24REG0343|Civil Engineering|IV Year|D|siva.343@kgcas.com|9875364662|B-|17/05/2003|Dindigul|Male|M.E.
+STU240344|Fathima Muthu|24REG0344|AI & Data Science|II Year|B|fathima.344@kgcas.com|9848066603|O+|03/12/2001|Chennai|Female|B.E.
+STU240345|Yokesh Subramanian|24REG0345|Electronics & Comm.|IV Year|C|yokesh.345@kgcas.com|9820363946|A-|28/01/2003|Karur|Male|B.E.
+STU240346|Balaji Patel|24REG0346|Mechanical Engineering|IV Year|A|balaji.346@kgcas.com|9849392242|A-|05/01/2001|Thanjavur|Male|M.E.
+STU240347|Yoga Gupta|24REG0347|Tamil|IV Year|A|yoga.347@kgcas.com|9881755844|A+|15/07/2002|Ooty|Female|M.A.
+STU240348|Jayasree Rangan|24REG0348|Chemistry|III Year|C|jayasree.348@kgcas.com|9895149865|A+|24/11/2001|Dharmapuri|Female|M.Sc.
+STU240349|Pradeep Thevar|24REG0349|Business Admin|IV Year|B|pradeep.349@kgcas.com|9810639720|O+|26/06/2002|Cuddalore|Male|B.Com
+STU240350|Varun Sharma|24REG0350|Chemistry|II Year|B|varun.350@kgcas.com|9850778345|B+|28/08/2002|Thanjavur|Male|B.Sc.
+STU240351|Rajesh Rao|24REG0351|Physics|II Year|A|rajesh.351@kgcas.com|9836446145|A+|25/05/2004|Pudukkottai|Male|B.Sc.
+STU240352|Rajan Bose|24REG0352|Tamil|II Year|A|rajan.352@kgcas.com|9874495286|AB-|10/05/2004|Virudhunagar|Male|B.A.
+STU240353|Naveen Narayanan|24REG0353|Civil Engineering|III Year|A|naveen.353@kgcas.com|9888025173|AB+|09/02/2003|Tiruppur|Male|M.E.
+STU240354|Indira Gopal|24REG0354|Commerce|IV Year|B|indira.354@kgcas.com|9840993919|A+|05/09/2002|Nagercoil|Female|B.Com
+STU240355|Preethi Muthu|24REG0355|Electrical & Electronics|IV Year|C|preethi.355@kgcas.com|9879658119|A+|08/04/2003|Ariyalur|Female|B.Tech
+STU240356|Vaishnavi Shanmugam|24REG0356|Physics|IV Year|D|vaishnavi.356@kgcas.com|9840086954|AB-|25/10/2001|Karur|Female|B.Sc.
+STU240357|Gomathi Iyer|24REG0357|Business Admin|II Year|B|gomathi.357@kgcas.com|9827059612|AB+|16/04/2004|Thoothukudi|Female|MBA
+STU240358|Keerthi Raj|24REG0358|Business Admin|I Year|D|keerthi.358@kgcas.com|9891439697|B-|20/12/2003|Trichy|Female|MBA
+STU240359|Ajay Vel|24REG0359|Chemistry|IV Year|D|ajay.359@kgcas.com|9884686310|B+|14/06/2004|Nagapattinam|Male|B.Sc.
+STU240360|Yuvan Sundaram|24REG0360|Physics|IV Year|B|yuvan.360@kgcas.com|9870969883|O-|02/11/2001|Salem|Male|B.Sc.
+STU240361|Vijay Sundaram|24REG0361|Business Admin|II Year|B|vijay.361@kgcas.com|9886061111|A-|18/03/2001|Trichy|Male|MBA
+STU240362|Vanitha Mehta|24REG0362|Cyber Security|II Year|D|vanitha.362@kgcas.com|9884233722|A-|23/02/2002|Villupuram|Female|B.Tech
+STU240363|Ezhilarasi Shanmugam|24REG0363|English|II Year|B|ezhilarasi.363@kgcas.com|9884555236|AB-|15/10/2003|Theni|Female|B.A.
+STU240364|Iswarya Moorthy|24REG0364|AI & Data Science|III Year|A|iswarya.364@kgcas.com|9870451902|O+|10/07/2001|Thoothukudi|Female|B.E.
+STU240365|Malathi Muthu|24REG0365|Electrical & Electronics|IV Year|C|malathi.365@kgcas.com|9859307033|AB-|02/05/2004|Namakkal|Female|B.E.
+STU240366|Siva Patel|24REG0366|Information Technology|I Year|B|siva.366@kgcas.com|9825701501|B+|07/04/2003|Salem|Male|MCA
+STU240367|Fathima Narayanan|24REG0367|Chemistry|IV Year|D|fathima.367@kgcas.com|9833268267|O+|25/09/2001|Thanjavur|Female|M.Sc.
+STU240368|Ilakkiya Nair|24REG0368|Electrical & Electronics|II Year|A|ilakkiya.368@kgcas.com|9856554860|AB+|11/07/2005|Coimbatore|Female|B.E.
+STU240369|Varalakshmi Moorthy|24REG0369|Mathematics|III Year|C|varalakshmi.369@kgcas.com|9875726221|AB-|17/07/2003|Namakkal|Female|M.Sc.
+STU240370|Yuvan Babu|24REG0370|Chemistry|II Year|B|yuvan.370@kgcas.com|9865744319|AB+|02/12/2004|Theni|Male|M.Sc.
+STU240371|Tharun Raman|24REG0371|Civil Engineering|III Year|C|tharun.371@kgcas.com|9866391592|B+|23/10/2003|Salem|Male|B.E.
+STU240372|Usha Pillai|24REG0372|Tamil|I Year|B|usha.372@kgcas.com|9880237221|B+|25/04/2005|Hosur|Female|B.A.
+STU240373|Shalini Chelvan|24REG0373|Civil Engineering|I Year|A|shalini.373@kgcas.com|9878355723|AB+|14/05/2006|Chennai|Female|B.E.
+STU240374|Yuvan Sekar|24REG0374|Chemistry|I Year|A|yuvan.374@kgcas.com|9828785641|B+|23/12/2004|Mayiladuthurai|Male|M.Sc.
+STU240375|Eswari Kannan|24REG0375|Cyber Security|II Year|A|eswari.375@kgcas.com|9892975226|B-|12/05/2003|Namakkal|Female|B.E.
+STU240376|Gomathi Vel|24REG0376|Commerce|II Year|C|gomathi.376@kgcas.com|9833124680|A-|20/07/2003|Villupuram|Female|M.Com
+STU240377|Lakshmi Iyer|24REG0377|Mechanical Engineering|II Year|C|lakshmi.377@kgcas.com|9891482485|A+|16/07/2002|Dindigul|Female|B.E.
+STU240378|Jagan Gupta|24REG0378|English|III Year|D|jagan.378@kgcas.com|9820541091|O-|24/08/2002|Nagapattinam|Male|M.A.
+STU240379|Varun Krishnan|24REG0379|Commerce|II Year|A|varun.379@kgcas.com|9877810241|A+|23/12/2003|Thanjavur|Male|B.Com
+STU240380|Rajesh Nath|24REG0380|Computer Science|I Year|C|rajesh.380@kgcas.com|9864434945|A-|07/02/2004|Tirunelveli|Male|B.E.
+STU240381|Shalini Kannan|24REG0381|Commerce|III Year|B|shalini.381@kgcas.com|9822195871|B+|11/12/2005|Kanchipuram|Female|B.Com
+STU240382|Yashwanth Pandiyan|24REG0382|English|III Year|D|yashwanth.382@kgcas.com|9858871802|O+|05/02/2002|Madurai|Male|B.A.
+STU240383|Krishna Rao|24REG0383|Physics|IV Year|A|krishna.383@kgcas.com|9874886685|B-|07/08/2004|Ooty|Male|M.Sc.
+STU240384|Aishwarya Pandian|24REG0384|Commerce|II Year|B|aishwarya.384@kgcas.com|9838429810|O+|13/05/2006|Vellore|Female|B.Com
+STU240385|Preethi Sharma|24REG0385|Commerce|IV Year|C|preethi.385@kgcas.com|9817389830|B+|23/05/2001|Pudukkottai|Female|B.Com
+STU240386|Thenmozhi Sekar|24REG0386|Mechanical Engineering|III Year|D|thenmozhi.386@kgcas.com|9820669662|A-|07/10/2003|Coimbatore|Female|M.E.
+STU240387|Yuvan Rao|24REG0387|Mechanical Engineering|I Year|A|yuvan.387@kgcas.com|9830127724|A-|25/04/2002|Ariyalur|Male|B.E.
+STU240388|Dhanalakshmi Devi|24REG0388|Electrical & Electronics|II Year|A|dhanalakshmi.388@kgcas.com|9890423351|B+|03/10/2002|Thanjavur|Female|B.Tech
+STU240389|Dhanalakshmi Iyer|24REG0389|Mathematics|IV Year|A|dhanalakshmi.389@kgcas.com|9847869445|O-|02/01/2001|Kanchipuram|Female|B.Sc.
+STU240390|Pranav Thevar|24REG0390|Mechanical Engineering|IV Year|A|pranav.390@kgcas.com|9883152932|A-|28/12/2001|Ariyalur|Male|M.E.
+STU240391|Malathi Verma|24REG0391|Information Technology|II Year|C|malathi.391@kgcas.com|9822869802|O-|20/10/2001|Namakkal|Female|MCA
+STU240392|Mythili Pandian|24REG0392|Cyber Security|IV Year|D|mythili.392@kgcas.com|9867415295|B+|04/03/2002|Erode|Female|B.Tech
+STU240393|Harikrishnan Thevar|24REG0393|Electrical & Electronics|I Year|D|harikrishnan.393@kgcas.com|9864635374|B+|02/12/2002|Hosur|Male|B.E.
+STU240394|Vishal Muthu|24REG0394|Mechanical Engineering|IV Year|D|vishal.394@kgcas.com|9863696911|AB-|23/11/2006|Perambalur|Male|B.E.
+STU240395|Uma Ganesan|24REG0395|Cyber Security|I Year|B|uma.395@kgcas.com|9831892848|AB+|07/01/2004|Dharmapuri|Female|B.Tech
+STU240396|Jeeva Bose|24REG0396|Business Admin|I Year|D|jeeva.396@kgcas.com|9838943279|A+|05/02/2003|Virudhunagar|Male|B.Com
+STU240397|Nithya Pandiyan|24REG0397|Physics|III Year|B|nithya.397@kgcas.com|9891225986|A-|19/02/2004|Tirunelveli|Female|M.Sc.
+STU240398|Naveen Raj|24REG0398|Civil Engineering|III Year|A|naveen.398@kgcas.com|9826850695|B-|09/07/2006|Coimbatore|Male|M.E.
+STU240399|Janani Reddy|24REG0399|Electrical & Electronics|II Year|A|janani.399@kgcas.com|9839430899|B+|12/07/2004|Tirunelveli|Female|B.E.
+STU240400|Dinesh Shanmugam|24REG0400|Information Technology|I Year|B|dinesh.400@kgcas.com|9888801794|A-|23/03/2005|Tiruvarur|Male|B.Tech
+STU240401|Kala Raman|24REG0401|English|I Year|C|kala.401@kgcas.com|9839030465|B+|25/04/2004|Cuddalore|Female|B.A.
+STU240402|Abinaya Raman|24REG0402|Civil Engineering|II Year|D|abinaya.402@kgcas.com|9889530550|AB-|20/06/2001|Nagercoil|Female|B.E.
+STU240403|Navin Rao|24REG0403|Electronics & Comm.|II Year|C|navin.403@kgcas.com|9846335822|O-|24/05/2002|Villupuram|Male|B.E.
+STU240404|Harish Devi|24REG0404|Physics|III Year|A|harish.404@kgcas.com|9826119404|O+|17/09/2005|Thoothukudi|Male|B.Sc.
+STU240405|Harish Pillai|24REG0405|Electronics & Comm.|III Year|A|harish.405@kgcas.com|9836271167|A-|10/01/2004|Nagercoil|Male|B.E.
+STU240406|Kavitha Babu|24REG0406|Mathematics|III Year|C|kavitha.406@kgcas.com|9814081239|A+|01/11/2003|Thanjavur|Female|M.Sc.
+STU240407|Saranya Vel|24REG0407|Physics|IV Year|B|saranya.407@kgcas.com|9844721124|AB+|16/09/2006|Virudhunagar|Female|M.Sc.
+STU240408|Rahul Nath|24REG0408|Information Technology|IV Year|D|rahul.408@kgcas.com|9822479558|O+|17/03/2004|Hosur|Male|B.E.
+STU240409|Shobha Prasad|24REG0409|Physics|I Year|C|shobha.409@kgcas.com|9812268203|B-|07/05/2005|Ooty|Female|B.Sc.
+STU240410|Chitra Iyengar|24REG0410|Computer Science|III Year|B|chitra.410@kgcas.com|9830410639|O+|05/09/2004|Cuddalore|Female|B.Tech
+STU240411|Ilakkiya Iyer|24REG0411|Physics|I Year|D|ilakkiya.411@kgcas.com|9821684045|AB+|12/06/2002|Nagapattinam|Female|B.Sc.
+STU240412|Akshaya Thevar|24REG0412|English|II Year|B|akshaya.412@kgcas.com|9868061613|B-|13/02/2006|Ramanathapuram|Female|M.A.
+STU240413|Sathya Krishnan|24REG0413|AI & Data Science|I Year|B|sathya.413@kgcas.com|9849854628|B-|23/10/2005|Erode|Female|B.Tech
+STU240414|Padma Bose|24REG0414|Business Admin|III Year|D|padma.414@kgcas.com|9874059245|B+|17/12/2003|Salem|Female|B.Com
+STU240415|Varalakshmi Pandiyan|24REG0415|AI & Data Science|I Year|C|varalakshmi.415@kgcas.com|9890768383|O-|17/07/2001|Thoothukudi|Female|B.E.
+STU240416|Sachin Rangan|24REG0416|Business Admin|I Year|A|sachin.416@kgcas.com|9898118012|O-|03/04/2005|Tirunelveli|Male|B.Com
+STU240417|Suresh Das|24REG0417|Civil Engineering|I Year|D|suresh.417@kgcas.com|9887990858|A-|02/05/2005|Ramanathapuram|Male|M.E.
+STU240418|Varalakshmi Iyer|24REG0418|English|II Year|A|varalakshmi.418@kgcas.com|9826847949|AB+|11/04/2003|Salem|Female|M.A.
+STU240419|Mithra Prasad|24REG0419|Commerce|II Year|D|mithra.419@kgcas.com|9824360093|A+|17/01/2003|Trichy|Male|M.Com
+STU240420|Kishore Krishnan|24REG0420|Tamil|II Year|B|kishore.420@kgcas.com|9846631297|A-|18/07/2004|Namakkal|Male|M.A.
+STU240421|Revathi Thevar|24REG0421|Mathematics|I Year|B|revathi.421@kgcas.com|9844976285|A+|04/01/2005|Dindigul|Female|M.Sc.
+STU240422|Anitha Sekar|24REG0422|Mechanical Engineering|IV Year|A|anitha.422@kgcas.com|9846068931|B-|16/01/2003|Karur|Female|M.E.
+STU240423|Niranjana Sharma|24REG0423|Computer Science|I Year|D|niranjana.423@kgcas.com|9822125887|AB-|17/01/2005|Theni|Female|B.Tech
+STU240424|Archana Rangan|24REG0424|Mathematics|I Year|A|archana.424@kgcas.com|9898866603|AB+|05/03/2003|Pudukkottai|Female|B.Sc.
+STU240425|Elango Chand|24REG0425|Computer Science|III Year|D|elango.425@kgcas.com|9897794424|O+|27/11/2002|Kanchipuram|Male|B.E.
+STU240426|Siva Thevar|24REG0426|Electrical & Electronics|I Year|A|siva.426@kgcas.com|9878785668|B+|03/12/2004|Tiruppur|Male|B.Tech
+STU240427|Nithya Chelvan|24REG0427|English|II Year|B|nithya.427@kgcas.com|9847339831|A-|14/12/2006|Theni|Female|B.A.
+STU240428|Gautam Chandra|24REG0428|Cyber Security|I Year|C|gautam.428@kgcas.com|9863469088|A-|18/08/2005|Tiruppur|Male|B.E.
+STU240429|Bala Das|24REG0429|Information Technology|III Year|D|bala.429@kgcas.com|9891799423|O+|13/09/2005|Kumbakonam|Male|B.Tech
+STU240430|Prakash Prasad|24REG0430|Information Technology|II Year|A|prakash.430@kgcas.com|9840977819|B-|19/10/2003|Erode|Male|B.E.
+STU240431|Varalakshmi Singh|24REG0431|Electronics & Comm.|II Year|D|varalakshmi.431@kgcas.com|9890457453|A-|04/09/2004|Erode|Female|B.E.
+STU240432|Vaishnavi Raman|24REG0432|Civil Engineering|III Year|C|vaishnavi.432@kgcas.com|9894699575|A+|13/10/2004|Sivakasi|Female|B.E.
+STU240433|Anand Pillai|24REG0433|Commerce|IV Year|D|anand.433@kgcas.com|9839523092|AB-|04/02/2002|Virudhunagar|Male|M.Com
+STU240434|Kanimozhi Reddy|24REG0434|Mechanical Engineering|IV Year|A|kanimozhi.434@kgcas.com|9864212920|O-|17/05/2001|Theni|Female|B.E.
+STU240435|Deepa Kannan|24REG0435|Cyber Security|I Year|D|deepa.435@kgcas.com|9833712693|O+|05/05/2001|Karur|Female|B.E.
+STU240436|Oviya Raman|24REG0436|Cyber Security|IV Year|A|oviya.436@kgcas.com|9872703646|O+|20/08/2002|Tirunelveli|Male|B.Tech
+STU240437|Thenmozhi Chand|24REG0437|Information Technology|I Year|A|thenmozhi.437@kgcas.com|9882612788|A+|13/09/2003|Nagercoil|Female|B.Tech
+STU240438|Gautam Narayanan|24REG0438|Cyber Security|III Year|B|gautam.438@kgcas.com|9891995667|AB-|03/10/2001|Tiruvarur|Male|B.E.
+STU240439|Krishna Gopal|24REG0439|Electrical & Electronics|III Year|D|krishna.439@kgcas.com|9841012378|B+|18/08/2002|Erode|Male|B.E.
+STU240440|Bhavani Iyengar|24REG0440|Tamil|II Year|A|bhavani.440@kgcas.com|9835168062|AB-|09/02/2005|Virudhunagar|Female|B.A.
+STU240441|Nandini Nair|24REG0441|Chemistry|IV Year|A|nandini.441@kgcas.com|9886048398|AB-|18/07/2001|Tiruvarur|Female|M.Sc.
+STU240442|Lokesh Narayanan|24REG0442|Information Technology|II Year|A|lokesh.442@kgcas.com|9841770815|B-|14/04/2005|Hosur|Male|MCA
+STU240443|Pavan Sundaram|24REG0443|English|II Year|D|pavan.443@kgcas.com|9883513243|B-|14/05/2004|Karur|Male|M.A.
+STU240444|Mahesh Gopal|24REG0444|Electronics & Comm.|IV Year|D|mahesh.444@kgcas.com|9841900405|O-|17/04/2001|Pollachi|Male|B.E.
+STU240445|Kirthana Moorthy|24REG0445|Chemistry|IV Year|B|kirthana.445@kgcas.com|9813629592|AB+|11/11/2001|Coimbatore|Female|M.Sc.
+STU240446|Gowri Sekar|24REG0446|Mechanical Engineering|IV Year|D|gowri.446@kgcas.com|9829809336|A+|02/10/2005|Namakkal|Female|B.E.
+STU240447|Mohana Varma|24REG0447|Electrical & Electronics|I Year|A|mohana.447@kgcas.com|9897589661|A+|08/10/2004|Trichy|Female|B.Tech
+STU240448|Chandra Raja|24REG0448|Mechanical Engineering|II Year|B|chandra.448@kgcas.com|9856790592|A-|05/02/2002|Madurai|Male|M.E.
+STU240449|Kavitha Chelvan|24REG0449|Chemistry|IV Year|D|kavitha.449@kgcas.com|9831932602|A+|09/09/2003|Dharmapuri|Female|B.Sc.
+STU240450|Nandha Velu|24REG0450|Business Admin|I Year|B|nandha.450@kgcas.com|9828902928|O+|08/11/2005|Ramanathapuram|Male|MBA
+STU240451|Amudha Rangan|24REG0451|Tamil|II Year|A|amudha.451@kgcas.com|9862994384|AB-|09/03/2005|Tiruppur|Female|B.A.
+STU240452|Feroz Singh|24REG0452|Electronics & Comm.|III Year|C|feroz.452@kgcas.com|9847032982|A+|16/07/2005|Tiruppur|Male|B.Tech
+STU240453|Karthik Kannan|24REG0453|Commerce|II Year|C|karthik.453@kgcas.com|9838406453|B+|14/06/2003|Erode|Male|M.Com
+STU240454|Nandha Narayanan|24REG0454|Electronics & Comm.|II Year|C|nandha.454@kgcas.com|9886404094|A-|27/11/2002|Tiruppur|Male|B.Tech
+STU240455|Janani Nath|24REG0455|Physics|I Year|A|janani.455@kgcas.com|9891302658|B-|09/01/2004|Dindigul|Female|B.Sc.
+STU240456|Deepa Bose|24REG0456|Chemistry|I Year|D|deepa.456@kgcas.com|9892219787|A-|23/11/2003|Nagercoil|Female|M.Sc.
+STU240457|Udhay Venkatesh|24REG0457|Computer Science|II Year|C|udhay.457@kgcas.com|9891894074|O+|11/05/2003|Perambalur|Male|B.Tech
+STU240458|Lakshman Subramanian|24REG0458|Computer Science|III Year|A|lakshman.458@kgcas.com|9837190475|A+|26/06/2005|Salem|Male|B.E.
+STU240459|Iniyan Arasu|24REG0459|Civil Engineering|II Year|D|iniyan.459@kgcas.com|9865876282|O+|27/01/2001|Pudukkottai|Male|M.E.
+STU240460|Suresh Babu|24REG0460|Cyber Security|II Year|C|suresh.460@kgcas.com|9864738038|A-|07/01/2006|Madurai|Male|B.Tech
+STU240461|Vikram Velu|24REG0461|AI & Data Science|III Year|B|vikram.461@kgcas.com|9818563309|B-|04/04/2005|Erode|Male|B.Tech
+STU240462|Vishal Iyer|24REG0462|AI & Data Science|II Year|A|vishal.462@kgcas.com|9865291117|A+|28/09/2001|Nagapattinam|Male|B.Tech
+STU240463|Chandru Venkatesh|24REG0463|Physics|IV Year|C|chandru.463@kgcas.com|9883027219|AB+|13/01/2004|Ariyalur|Male|B.Sc.
+STU240464|Brindha Verma|24REG0464|Computer Science|II Year|B|brindha.464@kgcas.com|9834170983|AB+|27/03/2005|Pudukkottai|Female|B.Tech
+STU240465|Abinaya Shanmugam|24REG0465|Physics|IV Year|C|abinaya.465@kgcas.com|9848705777|B+|12/06/2003|Salem|Female|B.Sc.
+STU240466|Sumathi Singh|24REG0466|Business Admin|II Year|D|sumathi.466@kgcas.com|9855795880|B+|23/01/2002|Madurai|Female|B.Com
+STU240467|Elango Gupta|24REG0467|Cyber Security|I Year|B|elango.467@kgcas.com|9888428180|O-|01/07/2001|Thanjavur|Male|B.Tech
+STU240468|Meenal Das|24REG0468|Electrical & Electronics|I Year|C|meenal.468@kgcas.com|9819926451|B-|18/02/2003|Ooty|Female|B.E.
+STU240469|Hemalatha Gopal|24REG0469|Computer Science|I Year|B|hemalatha.469@kgcas.com|9898091461|B-|16/08/2001|Krishnagiri|Female|B.E.
+STU240470|Oviya Singh|24REG0470|Mathematics|I Year|A|oviya.470@kgcas.com|9855678875|B+|19/09/2006|Dindigul|Male|M.Sc.
+STU240471|Aravind Devi|24REG0471|English|II Year|B|aravind.471@kgcas.com|9890087683|B-|21/12/2002|Namakkal|Male|M.A.
+STU240472|Kalpana Thevar|24REG0472|English|I Year|D|kalpana.472@kgcas.com|9846686966|B+|15/07/2004|Dharmapuri|Female|M.A.
+STU240473|Ezhilarasi Raman|24REG0473|Tamil|III Year|C|ezhilarasi.473@kgcas.com|9832950394|O+|06/11/2002|Pudukkottai|Female|B.A.
+STU240474|Nandini Kumar|24REG0474|Electrical & Electronics|II Year|A|nandini.474@kgcas.com|9884361569|O-|04/01/2005|Tiruppur|Female|B.Tech
+STU240475|Padma Kumar|24REG0475|Mechanical Engineering|II Year|D|padma.475@kgcas.com|9896747516|A-|23/03/2003|Ooty|Female|M.E.
+STU240476|Sunil Narayanan|24REG0476|AI & Data Science|I Year|C|sunil.476@kgcas.com|9869912012|A+|15/11/2002|Mayiladuthurai|Male|B.E.
+STU240477|Hari Varma|24REG0477|Business Admin|I Year|C|hari.477@kgcas.com|9827148480|O+|25/01/2001|Vellore|Male|B.Com
+STU240478|Siva Mehta|24REG0478|Business Admin|IV Year|B|siva.478@kgcas.com|9849390098|AB+|01/10/2005|Perambalur|Male|B.Com
+STU240479|Navin Selvan|24REG0479|English|III Year|C|navin.479@kgcas.com|9871448394|O-|13/02/2005|Tirunelveli|Male|M.A.
+STU240480|Ashok Raj|24REG0480|Physics|II Year|B|ashok.480@kgcas.com|9863400768|B-|28/05/2004|Thanjavur|Male|B.Sc.
+STU240481|Bhavani Prasad|24REG0481|Mathematics|II Year|C|bhavani.481@kgcas.com|9819316564|A-|20/01/2004|Chennai|Female|M.Sc.
+STU240482|Keerthi Iyengar|24REG0482|Computer Science|IV Year|A|keerthi.482@kgcas.com|9813538239|B-|11/03/2003|Virudhunagar|Female|B.E.
+STU240483|Anil Swamy|24REG0483|Cyber Security|II Year|C|anil.483@kgcas.com|9848875088|A+|05/01/2005|Perambalur|Male|B.Tech
+STU240484|Mohana Rao|24REG0484|Business Admin|IV Year|D|mohana.484@kgcas.com|9861103914|AB+|09/09/2004|Dharmapuri|Female|B.Com
+STU240485|Kumar Devi|24REG0485|Business Admin|II Year|A|kumar.485@kgcas.com|9867566721|O+|21/02/2001|Pollachi|Male|MBA
+STU240486|Lakshmi Shanmugam|24REG0486|English|IV Year|D|lakshmi.486@kgcas.com|9820505530|AB-|06/07/2006|Tiruppur|Female|M.A.
+STU240487|Harish Nathan|24REG0487|Civil Engineering|III Year|A|harish.487@kgcas.com|9859192150|O-|06/01/2005|Thoothukudi|Male|M.E.
+STU240488|Abinaya Nath|24REG0488|Physics|II Year|C|abinaya.488@kgcas.com|9876358615|AB-|05/10/2001|Pollachi|Female|M.Sc.
+STU240489|Nandhini Das|24REG0489|Business Admin|IV Year|A|nandhini.489@kgcas.com|9830702439|B+|04/01/2006|Villupuram|Female|MBA
+STU240490|Durga Singh|24REG0490|Mathematics|II Year|A|durga.490@kgcas.com|9827858661|B+|17/04/2004|Namakkal|Female|M.Sc.
+STU240491|Ravi Iyer|24REG0491|Business Admin|IV Year|A|ravi.491@kgcas.com|9849171742|A-|18/01/2003|Ooty|Male|B.Com
+STU240492|Navin Mani|24REG0492|Commerce|I Year|D|navin.492@kgcas.com|9822518840|AB+|04/11/2005|Coimbatore|Male|B.Com
+STU240493|Mukesh Kumar|24REG0493|Information Technology|I Year|C|mukesh.493@kgcas.com|9827739309|A-|18/03/2001|Nagercoil|Male|B.E.
+STU240494|Madhan Rangan|24REG0494|Mechanical Engineering|I Year|B|madhan.494@kgcas.com|9838698330|A+|27/04/2006|Theni|Male|M.E.
+STU240495|Vishal Nathan|24REG0495|AI & Data Science|I Year|D|vishal.495@kgcas.com|9893949744|A+|02/03/2004|Nagapattinam|Male|B.Tech
+STU240496|Bharathi Sekar|24REG0496|Business Admin|II Year|A|bharathi.496@kgcas.com|9864381318|B+|10/12/2001|Theni|Female|B.Com
+STU240497|Indira Das|24REG0497|Commerce|III Year|C|indira.497@kgcas.com|9832760189|AB+|25/04/2004|Nagapattinam|Female|M.Com
+STU240498|Sangeetha Prasad|24REG0498|Commerce|III Year|A|sangeetha.498@kgcas.com|9827864112|A-|02/04/2003|Pudukkottai|Female|B.Com
+STU240499|Suganya Mehta|24REG0499|Computer Science|II Year|B|suganya.499@kgcas.com|9879886595|O+|03/10/2006|Madurai|Female|B.Tech
+STU240500|Janani Murugan|24REG0500|Electrical & Electronics|II Year|B|janani.500@kgcas.com|9893313059|AB+|09/06/2005|Madurai|Female|B.E.
+STU240501|Buvana Patel|24REG0501|Cyber Security|I Year|A|buvana.501@kgcas.com|9878577472|AB+|02/11/2001|Kanchipuram|Female|B.Tech
+STU240502|Vidya Sharma|24REG0502|Tamil|IV Year|B|vidya.502@kgcas.com|9828803138|O+|09/12/2003|Thanjavur|Female|M.A.
+STU240503|Kavitha Arasu|24REG0503|Civil Engineering|I Year|B|kavitha.503@kgcas.com|9811578147|A-|09/05/2006|Kanchipuram|Female|M.E.
+STU240504|Eswari Iyengar|24REG0504|Electronics & Comm.|IV Year|A|eswari.504@kgcas.com|9874597751|AB-|14/05/2003|Hosur|Female|B.Tech
+STU240505|Senthil Mani|24REG0505|Cyber Security|I Year|B|senthil.505@kgcas.com|9889111991|A+|20/12/2003|Thanjavur|Male|B.E.
+STU240506|Sarath Nair|24REG0506|Commerce|IV Year|C|sarath.506@kgcas.com|9815698239|AB-|12/04/2001|Ooty|Male|B.Com
+STU240507|Riya Sharma|24REG0507|Cyber Security|I Year|A|riya.507@kgcas.com|9814940747|O-|07/08/2005|Krishnagiri|Female|B.E.
+STU240508|Rajesh Devi|24REG0508|Mathematics|II Year|D|rajesh.508@kgcas.com|9868669785|AB-|23/07/2001|Dindigul|Male|M.Sc.
+STU240509|Kala Raman|24REG0509|Electronics & Comm.|II Year|C|kala.509@kgcas.com|9876384175|O+|19/01/2003|Karur|Female|B.E.
+STU240510|Gomathi Vel|24REG0510|Commerce|III Year|C|gomathi.510@kgcas.com|9810658617|AB+|06/06/2001|Dharmapuri|Female|B.Com
+STU240511|Krishna Mehta|24REG0511|Mathematics|I Year|C|krishna.511@kgcas.com|9861554568|AB-|23/06/2003|Mayiladuthurai|Male|B.Sc.
+STU240512|Sathya Raj|24REG0512|Physics|III Year|C|sathya.512@kgcas.com|9848497079|B+|08/06/2003|Kanchipuram|Female|M.Sc.
+STU240513|Yuvan Varma|24REG0513|Computer Science|I Year|B|yuvan.513@kgcas.com|9816549524|O+|06/09/2006|Pollachi|Male|MCA
+STU240514|Aarthi Babu|24REG0514|Mathematics|III Year|C|aarthi.514@kgcas.com|9846137199|B+|26/08/2005|Thoothukudi|Female|B.Sc.
+STU240515|Chandra Kannan|24REG0515|Cyber Security|I Year|C|chandra.515@kgcas.com|9885485826|AB+|10/08/2006|Pollachi|Male|B.Tech
+STU240516|Senthil Chandra|24REG0516|Mechanical Engineering|II Year|D|senthil.516@kgcas.com|9876445323|B-|02/07/2005|Kanchipuram|Male|B.E.
+STU240517|Mahesh Mani|24REG0517|Civil Engineering|I Year|B|mahesh.517@kgcas.com|9867901806|AB-|25/07/2002|Tirunelveli|Male|M.E.
+STU240518|Suganya Sharma|24REG0518|Tamil|III Year|D|suganya.518@kgcas.com|9874040708|O-|13/03/2005|Chennai|Female|B.A.
+STU240519|Vaishnavi Arasu|24REG0519|English|II Year|C|vaishnavi.519@kgcas.com|9815387262|O+|15/03/2002|Tiruvarur|Female|M.A.
+STU240520|Pranav Ganesan|24REG0520|Cyber Security|III Year|B|pranav.520@kgcas.com|9890731851|A+|15/04/2003|Theni|Male|B.E.
+STU240521|Bala Chandra|24REG0521|Computer Science|I Year|D|bala.521@kgcas.com|9881509453|A-|23/07/2001|Coimbatore|Male|MCA
+STU240522|Padma Iyer|24REG0522|Computer Science|I Year|A|padma.522@kgcas.com|9816640372|O-|12/03/2004|Karur|Female|B.E.
+STU240523|Varalakshmi Sharma|24REG0523|Physics|II Year|B|varalakshmi.523@kgcas.com|9841578975|A-|16/03/2005|Namakkal|Female|B.Sc.
+STU240524|Usha Patel|24REG0524|Tamil|II Year|C|usha.524@kgcas.com|9899891592|O-|23/11/2005|Tiruvarur|Female|M.A.
+STU240525|Lohith Singh|24REG0525|Chemistry|III Year|D|lohith.525@kgcas.com|9891785860|B-|26/10/2001|Thanjavur|Male|M.Sc.
+STU240526|Manoj Raja|24REG0526|Commerce|II Year|C|manoj.526@kgcas.com|9853204549|B-|27/10/2005|Madurai|Male|B.Com
+STU240527|Vishal Nair|24REG0527|Computer Science|II Year|B|vishal.527@kgcas.com|9894372855|AB+|12/07/2006|Ooty|Male|B.Tech
+STU240528|Jaya Chelvan|24REG0528|Electronics & Comm.|III Year|C|jaya.528@kgcas.com|9821434166|B+|27/07/2006|Thanjavur|Female|B.Tech
+STU240529|Pavan Chelvan|24REG0529|Mathematics|III Year|C|pavan.529@kgcas.com|9899934830|B+|12/08/2006|Tirunelveli|Male|M.Sc.
+STU240530|Vivek Sharma|24REG0530|Cyber Security|II Year|A|vivek.530@kgcas.com|9824724145|B-|17/05/2002|Mayiladuthurai|Male|B.Tech
+STU240531|Dharan Moorthy|24REG0531|Electronics & Comm.|I Year|C|dharan.531@kgcas.com|9847075718|O+|22/07/2004|Perambalur|Male|B.E.
+STU240532|Suresh Reddy|24REG0532|Business Admin|I Year|A|suresh.532@kgcas.com|9811649688|O-|16/10/2002|Karur|Male|B.Com
+STU240533|Akash Subramanian|24REG0533|AI & Data Science|III Year|C|akash.533@kgcas.com|9842032418|A+|18/02/2001|Tiruppur|Male|B.Tech
+STU240534|Varun Shanmugam|24REG0534|Cyber Security|I Year|A|varun.534@kgcas.com|9878662415|A-|20/12/2001|Ooty|Male|B.Tech
+STU240535|Yamini Verma|24REG0535|AI & Data Science|I Year|C|yamini.535@kgcas.com|9874638242|AB-|28/04/2001|Kanchipuram|Female|B.E.
+STU240536|Vighnesh Vel|24REG0536|Chemistry|I Year|B|vighnesh.536@kgcas.com|9847866581|A+|20/09/2003|Mayiladuthurai|Male|M.Sc.
+STU240537|Kumar Verma|24REG0537|Computer Science|III Year|D|kumar.537@kgcas.com|9889603740|A+|01/11/2006|Virudhunagar|Male|MCA
+STU240538|Prakash Mehta|24REG0538|Mechanical Engineering|III Year|C|prakash.538@kgcas.com|9819504318|AB+|01/05/2003|Pollachi|Male|B.E.
+STU240539|Vidya Singh|24REG0539|Physics|III Year|D|vidya.539@kgcas.com|9838338332|A+|16/04/2001|Krishnagiri|Female|M.Sc.
+STU240540|Thenmozhi Devi|24REG0540|Mathematics|II Year|D|thenmozhi.540@kgcas.com|9836672921|A+|06/11/2001|Nagercoil|Female|B.Sc.
+STU240541|Madhu Nathan|24REG0541|AI & Data Science|I Year|B|madhu.541@kgcas.com|9823044864|AB+|13/02/2004|Chennai|Female|B.Tech
+STU240542|Balaji Swamy|24REG0542|Physics|I Year|A|balaji.542@kgcas.com|9870916788|A+|02/06/2001|Namakkal|Male|M.Sc.
+STU240543|Akshaya Krishnan|24REG0543|Mechanical Engineering|III Year|D|akshaya.543@kgcas.com|9820710518|A+|25/04/2005|Karur|Female|B.E.
+STU240544|Divya Nathan|24REG0544|AI & Data Science|III Year|C|divya.544@kgcas.com|9811652750|O-|08/11/2002|Tiruvarur|Female|B.Tech
+STU240545|Amudha Selvan|24REG0545|Cyber Security|II Year|A|amudha.545@kgcas.com|9898329522|A+|16/05/2004|Trichy|Female|B.Tech
+STU240546|Navin Rangan|24REG0546|Mathematics|II Year|B|navin.546@kgcas.com|9864271759|B-|17/01/2006|Ariyalur|Male|B.Sc.
+STU240547|Manoj Chand|24REG0547|Information Technology|III Year|C|manoj.547@kgcas.com|9825905683|AB-|26/03/2004|Pollachi|Male|B.Tech
+STU240548|Janani Kannan|24REG0548|Electrical & Electronics|IV Year|A|janani.548@kgcas.com|9858915219|O-|27/08/2004|Madurai|Female|B.Tech
+STU240549|Nirmal Rangan|24REG0549|Computer Science|I Year|C|nirmal.549@kgcas.com|9848654942|O-|26/08/2002|Kanchipuram|Male|MCA
+STU240550|Kala Mani|24REG0550|Business Admin|III Year|B|kala.550@kgcas.com|9826697389|AB-|03/06/2004|Karur|Female|B.Com
+STU240551|Karthik Sekar|24REG0551|Electrical & Electronics|IV Year|C|karthik.551@kgcas.com|9844166061|A-|10/09/2004|Erode|Male|B.Tech
+STU240552|Bharathi Varma|24REG0552|Commerce|IV Year|A|bharathi.552@kgcas.com|9894021809|B+|12/01/2005|Trichy|Female|B.Com
+STU240553|Vimal Nair|24REG0553|AI & Data Science|I Year|B|vimal.553@kgcas.com|9834486358|A-|07/10/2005|Sivakasi|Male|B.Tech
+STU240554|Naveen Moorthy|24REG0554|Electronics & Comm.|I Year|D|naveen.554@kgcas.com|9881793725|O+|08/03/2006|Perambalur|Male|B.Tech
+STU240555|Kavin Chand|24REG0555|Chemistry|III Year|B|kavin.555@kgcas.com|9816335207|AB+|18/10/2005|Theni|Male|M.Sc.
+STU240556|Mythili Nath|24REG0556|Civil Engineering|IV Year|D|mythili.556@kgcas.com|9859524727|B-|07/10/2002|Kumbakonam|Female|M.E.
+STU240557|Yokesh Vel|24REG0557|Electrical & Electronics|II Year|D|yokesh.557@kgcas.com|9861700282|A-|19/06/2004|Theni|Male|B.Tech
+STU240558|Vanitha Rangan|24REG0558|Mathematics|III Year|A|vanitha.558@kgcas.com|9857218008|O-|13/09/2004|Perambalur|Female|M.Sc.
+STU240559|Mohan Nathan|24REG0559|Business Admin|IV Year|C|mohan.559@kgcas.com|9852083886|O+|27/10/2005|Thoothukudi|Male|B.Com
+STU240560|Prakash Patel|24REG0560|Electronics & Comm.|III Year|B|prakash.560@kgcas.com|9849827414|A-|16/08/2001|Mayiladuthurai|Male|B.Tech
+STU240561|Durga Vel|24REG0561|Cyber Security|IV Year|B|durga.561@kgcas.com|9894406593|A+|23/10/2006|Cuddalore|Female|B.Tech
+STU240562|Thenmozhi Arasu|24REG0562|Physics|IV Year|B|thenmozhi.562@kgcas.com|9864947211|A+|27/11/2003|Madurai|Female|M.Sc.
+STU240563|Abinaya Das|24REG0563|Civil Engineering|IV Year|B|abinaya.563@kgcas.com|9823688515|A+|01/06/2005|Namakkal|Female|M.E.
+STU240564|Gautam Moorthy|24REG0564|Mathematics|I Year|B|gautam.564@kgcas.com|9831740756|B-|05/04/2005|Tirunelveli|Male|B.Sc.
+STU240565|Nandha Chelvan|24REG0565|Information Technology|II Year|C|nandha.565@kgcas.com|9894227279|A+|05/07/2004|Theni|Male|MCA
+STU240566|Vijay Vel|24REG0566|Electrical & Electronics|I Year|A|vijay.566@kgcas.com|9874614060|AB-|26/04/2002|Villupuram|Male|B.E.
+STU240567|Arjun Kannan|24REG0567|Electrical & Electronics|I Year|C|arjun.567@kgcas.com|9863372280|AB-|07/08/2005|Madurai|Male|B.E.
+STU240568|Nirmal Muthu|24REG0568|Mechanical Engineering|IV Year|B|nirmal.568@kgcas.com|9895440341|AB-|25/10/2006|Tiruppur|Male|B.E.
+STU240569|Ezhil Mehta|24REG0569|AI & Data Science|I Year|A|ezhil.569@kgcas.com|9829433692|A-|23/04/2004|Kumbakonam|Male|B.E.
+STU240570|Rajesh Sharma|24REG0570|Tamil|I Year|B|rajesh.570@kgcas.com|9897589034|B-|23/03/2005|Dharmapuri|Male|B.A.
+STU240571|Sneha Nair|24REG0571|Commerce|III Year|C|sneha.571@kgcas.com|9881574485|AB-|12/01/2004|Thoothukudi|Female|M.Com
+STU240572|Jagan Shanmugam|24REG0572|AI & Data Science|IV Year|A|jagan.572@kgcas.com|9828763992|A-|05/08/2003|Perambalur|Male|B.E.
+STU240573|Kalpana Iyer|24REG0573|Commerce|IV Year|D|kalpana.573@kgcas.com|9852708075|B-|13/06/2002|Dharmapuri|Female|M.Com
+STU240574|Jayant Mehta|24REG0574|English|III Year|C|jayant.574@kgcas.com|9816649474|O+|17/03/2004|Thoothukudi|Male|B.A.
+STU240575|Gautam Babu|24REG0575|Cyber Security|I Year|D|gautam.575@kgcas.com|9839023466|AB+|02/11/2004|Dindigul|Male|B.E.
+STU240576|Buvana Gopal|24REG0576|Mechanical Engineering|II Year|B|buvana.576@kgcas.com|9867442386|B-|04/05/2003|Dharmapuri|Female|M.E.
+STU240577|Nandini Chelvan|24REG0577|Information Technology|III Year|C|nandini.577@kgcas.com|9878840554|AB+|09/03/2001|Kanchipuram|Female|MCA
+STU240578|Rajan Krishnan|24REG0578|Business Admin|I Year|A|rajan.578@kgcas.com|9827012127|AB-|11/08/2004|Madurai|Male|B.Com
+STU240579|Lakshmi Iyer|24REG0579|Chemistry|II Year|A|lakshmi.579@kgcas.com|9840516327|A-|23/01/2004|Salem|Female|M.Sc.
+STU240580|Kalpana Selvan|24REG0580|Commerce|I Year|D|kalpana.580@kgcas.com|9880323979|O+|10/09/2002|Vellore|Female|M.Com
+STU240581|Nirmal Devi|24REG0581|Civil Engineering|III Year|B|nirmal.581@kgcas.com|9856001039|B+|10/01/2005|Thanjavur|Male|M.E.
+STU240582|Prakash Arasu|24REG0582|Commerce|IV Year|D|prakash.582@kgcas.com|9848963670|B+|13/02/2004|Erode|Male|B.Com
+STU240583|Gokul Reddy|24REG0583|AI & Data Science|II Year|A|gokul.583@kgcas.com|9828671026|B+|21/04/2001|Villupuram|Male|B.Tech
+STU240584|Rajesh Patel|24REG0584|Electronics & Comm.|III Year|B|rajesh.584@kgcas.com|9831172871|AB+|14/05/2005|Mayiladuthurai|Male|B.E.
+STU240585|Dinesh Nathan|24REG0585|Commerce|IV Year|A|dinesh.585@kgcas.com|9877264899|O-|11/07/2006|Virudhunagar|Male|B.Com
+STU240586|Senthil Babu|24REG0586|Electronics & Comm.|I Year|B|senthil.586@kgcas.com|9864973079|A-|10/04/2005|Pudukkottai|Male|B.Tech
+STU240587|Uma Reddy|24REG0587|Mathematics|II Year|A|uma.587@kgcas.com|9836339943|O-|11/07/2005|Sivakasi|Female|B.Sc.
+STU240588|Elakiya Ganesan|24REG0588|Business Admin|III Year|A|elakiya.588@kgcas.com|9823414087|B-|14/02/2002|Karur|Female|MBA
+STU240589|Nithya Singh|24REG0589|Civil Engineering|II Year|D|nithya.589@kgcas.com|9828883504|B-|27/10/2005|Thoothukudi|Female|B.E.
+STU240590|Anish Pillai|24REG0590|Chemistry|III Year|A|anish.590@kgcas.com|9893763734|B-|26/07/2006|Hosur|Male|M.Sc.
+STU240591|Yamuna Singh|24REG0591|Mechanical Engineering|III Year|C|yamuna.591@kgcas.com|9813813091|A+|08/01/2006|Krishnagiri|Female|M.E.
+STU240592|Gomathi Raj|24REG0592|Electrical & Electronics|III Year|A|gomathi.592@kgcas.com|9858107193|B+|24/01/2006|Dharmapuri|Female|B.E.
+STU240593|Sathish Singh|24REG0593|Computer Science|I Year|A|sathish.593@kgcas.com|9892233656|B+|23/03/2003|Tiruvarur|Male|B.E.
+STU240594|Kirthana Raja|24REG0594|Tamil|I Year|D|kirthana.594@kgcas.com|9872529612|AB+|27/06/2005|Madurai|Female|B.A.
+STU240595|Chithra Pandiyan|24REG0595|Chemistry|I Year|B|chithra.595@kgcas.com|9871308582|B+|14/10/2004|Tiruvarur|Female|B.Sc.
+STU240596|Gomathi Rao|24REG0596|Computer Science|II Year|B|gomathi.596@kgcas.com|9830996557|A-|19/08/2002|Thoothukudi|Female|B.Tech
+STU240597|Amudha Moorthy|24REG0597|Information Technology|II Year|C|amudha.597@kgcas.com|9824294033|A-|10/06/2001|Perambalur|Female|B.E.
+STU240598|Malathi Iyer|24REG0598|Tamil|IV Year|A|malathi.598@kgcas.com|9855375387|AB+|10/06/2005|Tiruvarur|Female|B.A.
+STU240599|Lakshmi Mani|24REG0599|English|III Year|D|lakshmi.599@kgcas.com|9867985364|B+|03/10/2003|Namakkal|Female|B.A.
+STU240600|Lakshman Reddy|24REG0600|Physics|II Year|C|lakshman.600@kgcas.com|9874402760|O-|13/09/2003|Virudhunagar|Male|B.Sc.
+STU240601|Raghu Moorthy|24REG0601|Commerce|I Year|D|raghu.601@kgcas.com|9812111907|B+|04/06/2005|Chennai|Male|M.Com
+STU240602|Uma Rao|24REG0602|Electronics & Comm.|III Year|A|uma.602@kgcas.com|9836396050|AB-|16/01/2002|Thanjavur|Female|B.E.
+STU240603|Sarath Muthu|24REG0603|Electronics & Comm.|IV Year|B|sarath.603@kgcas.com|9820422034|A+|23/04/2001|Mayiladuthurai|Male|B.Tech
+STU240604|Madhan Nath|24REG0604|Mathematics|IV Year|D|madhan.604@kgcas.com|9892115433|AB-|01/03/2005|Dindigul|Male|M.Sc.
+STU240605|Radha Gupta|24REG0605|Chemistry|I Year|C|radha.605@kgcas.com|9885088237|AB+|24/09/2005|Krishnagiri|Female|M.Sc.
+STU240606|Prabhu Varma|24REG0606|Information Technology|II Year|A|prabhu.606@kgcas.com|9874798376|A+|10/06/2003|Tiruppur|Male|MCA
+STU240607|Abhinav Raja|24REG0607|Physics|III Year|B|abhinav.607@kgcas.com|9895107049|O-|01/03/2005|Nagercoil|Male|M.Sc.
+STU240608|Nandhini Sundaram|24REG0608|Cyber Security|II Year|A|nandhini.608@kgcas.com|9848914203|O+|21/01/2001|Pudukkottai|Female|B.Tech
+STU240609|Tharun Pandiyan|24REG0609|Cyber Security|IV Year|C|tharun.609@kgcas.com|9870304442|B+|25/02/2003|Tiruppur|Male|B.Tech
+STU240610|Archana Muthu|24REG0610|Civil Engineering|I Year|B|archana.610@kgcas.com|9816793463|O-|03/09/2002|Karur|Female|M.E.
+STU240611|Yoga Subramanian|24REG0611|Information Technology|III Year|B|yoga.611@kgcas.com|9841907736|A+|10/01/2002|Ramanathapuram|Female|B.E.
+STU240612|Yamuna Sekar|24REG0612|English|III Year|C|yamuna.612@kgcas.com|9884586277|O-|03/09/2003|Kanchipuram|Female|M.A.
+STU240613|Yokesh Ganesan|24REG0613|Computer Science|I Year|A|yokesh.613@kgcas.com|9844561122|AB+|11/01/2005|Kanchipuram|Male|B.E.
+STU240614|Lakshmi Nathan|24REG0614|Civil Engineering|IV Year|D|lakshmi.614@kgcas.com|9887011303|O+|03/11/2006|Dharmapuri|Female|B.E.
+STU240615|Kavin Muthu|24REG0615|Electronics & Comm.|II Year|A|kavin.615@kgcas.com|9856774715|A+|17/01/2002|Ramanathapuram|Male|B.E.
+STU240616|Dharan Arasu|24REG0616|Chemistry|IV Year|D|dharan.616@kgcas.com|9831268472|B+|03/07/2002|Kumbakonam|Male|B.Sc.
+STU240617|Aakash Nath|24REG0617|Cyber Security|IV Year|C|aakash.617@kgcas.com|9899664659|B+|03/01/2002|Ooty|Male|B.E.
+STU240618|Thiru Raj|24REG0618|AI & Data Science|I Year|C|thiru.618@kgcas.com|9845095782|A-|11/04/2004|Tiruppur|Male|B.E.
+STU240619|Yuvan Nair|24REG0619|Information Technology|III Year|A|yuvan.619@kgcas.com|9882254762|O+|16/01/2004|Kanchipuram|Male|B.Tech
+STU240620|Iswarya Varma|24REG0620|Business Admin|IV Year|A|iswarya.620@kgcas.com|9847628402|B-|07/09/2004|Mayiladuthurai|Female|MBA
+STU240621|Eswari Muthu|24REG0621|Mathematics|IV Year|A|eswari.621@kgcas.com|9838549719|B-|18/09/2003|Tirunelveli|Female|B.Sc.
+STU240622|Kalpana Narayanan|24REG0622|Commerce|III Year|B|kalpana.622@kgcas.com|9836801230|B-|18/10/2005|Namakkal|Female|B.Com
+STU240623|Vaishnavi Raj|24REG0623|Mathematics|I Year|C|vaishnavi.623@kgcas.com|9819332849|B+|05/07/2003|Krishnagiri|Female|B.Sc.
+STU240624|Nandha Subramanian|24REG0624|Business Admin|I Year|B|nandha.624@kgcas.com|9860553796|A-|23/01/2002|Sivakasi|Male|B.Com
+STU240625|Udhay Mani|24REG0625|English|I Year|A|udhay.625@kgcas.com|9850670245|A+|04/11/2003|Theni|Male|M.A.
+STU240626|Anil Nair|24REG0626|Commerce|I Year|A|anil.626@kgcas.com|9817957826|A-|12/07/2004|Pollachi|Male|M.Com
+STU240627|Kalpana Gupta|24REG0627|Business Admin|III Year|B|kalpana.627@kgcas.com|9812522571|O-|17/06/2001|Mayiladuthurai|Female|MBA
+STU240628|Pradeep Babu|24REG0628|Tamil|IV Year|D|pradeep.628@kgcas.com|9874815431|AB-|08/08/2001|Pudukkottai|Male|M.A.
+STU240629|Selvi Gupta|24REG0629|Information Technology|II Year|B|selvi.629@kgcas.com|9884427133|AB+|11/09/2006|Pudukkottai|Female|MCA
+STU240630|Krishna Iyer|24REG0630|Information Technology|I Year|A|krishna.630@kgcas.com|9843683124|AB-|27/02/2004|Kumbakonam|Male|B.E.
+STU240631|Hari Raja|24REG0631|Tamil|II Year|A|hari.631@kgcas.com|9877307587|O+|17/06/2005|Theni|Male|M.A.
+STU240632|Gomathi Varma|24REG0632|Electrical & Electronics|IV Year|A|gomathi.632@kgcas.com|9873611617|O+|07/07/2004|Pudukkottai|Female|B.E.
+STU240633|Charumathi Varma|24REG0633|Physics|I Year|C|charumathi.633@kgcas.com|9846017993|A-|06/12/2001|Mayiladuthurai|Female|M.Sc.
+STU240634|Akshaya Gupta|24REG0634|Information Technology|III Year|C|akshaya.634@kgcas.com|9820569008|A+|24/03/2002|Dindigul|Female|B.E.
+STU240635|Niranjana Iyer|24REG0635|Mechanical Engineering|I Year|B|niranjana.635@kgcas.com|9848879794|B+|03/08/2002|Perambalur|Female|B.E.
+STU240636|Eswari Mani|24REG0636|Electrical & Electronics|II Year|B|eswari.636@kgcas.com|9877229416|A+|17/04/2005|Mayiladuthurai|Female|B.E.
+STU240637|Riya Narayanan|24REG0637|Information Technology|I Year|D|riya.637@kgcas.com|9837093881|B+|23/11/2005|Tirunelveli|Female|MCA
+STU240638|Pooja Chandra|24REG0638|English|I Year|A|pooja.638@kgcas.com|9870556423|O+|08/02/2004|Coimbatore|Female|B.A.
+STU240639|Amrit Iyer|24REG0639|Mechanical Engineering|III Year|B|amrit.639@kgcas.com|9843778082|A+|25/10/2002|Sivakasi|Male|M.E.
+STU240640|Padma Mani|24REG0640|Chemistry|III Year|A|padma.640@kgcas.com|9869891248|O+|17/05/2002|Kumbakonam|Female|M.Sc.
+STU240641|Amudha Thevar|24REG0641|Civil Engineering|II Year|A|amudha.641@kgcas.com|9821292275|AB-|13/05/2001|Virudhunagar|Female|B.E.
+STU240642|Sumathi Rao|24REG0642|Electrical & Electronics|III Year|D|sumathi.642@kgcas.com|9866736135|A+|10/01/2002|Ooty|Female|B.E.
+STU240643|Chandra Devi|24REG0643|Civil Engineering|III Year|C|chandra.643@kgcas.com|9883702862|A+|13/11/2006|Ooty|Male|M.E.
+STU240644|Niranjana Prasad|24REG0644|Business Admin|II Year|B|niranjana.644@kgcas.com|9871581726|B-|07/10/2003|Namakkal|Female|B.Com
+STU240645|Meena Kannan|24REG0645|Tamil|I Year|B|meena.645@kgcas.com|9872398522|AB-|02/02/2002|Kanchipuram|Female|B.A.
+STU240646|Usha Venkatesh|24REG0646|Civil Engineering|II Year|C|usha.646@kgcas.com|9860780196|AB+|28/07/2005|Pollachi|Female|B.E.
+STU240647|Brindha Raj|24REG0647|Business Admin|IV Year|D|brindha.647@kgcas.com|9852792225|AB-|11/08/2001|Perambalur|Female|MBA
+STU240648|Yuvan Thevar|24REG0648|Tamil|IV Year|B|yuvan.648@kgcas.com|9848240005|AB+|06/08/2001|Coimbatore|Male|M.A.
+STU240649|Logesh Mehta|24REG0649|Electrical & Electronics|IV Year|A|logesh.649@kgcas.com|9841892453|AB-|28/01/2001|Karur|Male|B.E.
+STU240650|Vimal Selvan|24REG0650|Physics|II Year|D|vimal.650@kgcas.com|9899020568|A+|17/02/2006|Pollachi|Male|M.Sc.
+STU240651|Sunil Devi|24REG0651|English|II Year|B|sunil.651@kgcas.com|9839683726|A+|02/05/2001|Vellore|Male|B.A.
+STU240652|Jothika Gopal|24REG0652|Physics|IV Year|A|jothika.652@kgcas.com|9849577030|A+|24/01/2003|Tiruvarur|Female|M.Sc.
+STU240653|Hemalatha Chelvan|24REG0653|Mathematics|III Year|B|hemalatha.653@kgcas.com|9811869473|O-|12/05/2006|Cuddalore|Female|M.Sc.
+STU240654|Kavin Nair|24REG0654|Electrical & Electronics|IV Year|C|kavin.654@kgcas.com|9826137212|O-|08/01/2003|Coimbatore|Male|B.E.
+STU240655|Chandra Nair|24REG0655|Physics|II Year|B|chandra.655@kgcas.com|9875860469|A-|09/01/2005|Madurai|Male|M.Sc.
+STU240656|Pradeep Narayanan|24REG0656|AI & Data Science|III Year|A|pradeep.656@kgcas.com|9873960389|B+|17/06/2004|Karur|Male|B.E.
+STU240657|Akshaya Vel|24REG0657|Computer Science|IV Year|D|akshaya.657@kgcas.com|9851469375|A-|08/03/2002|Thanjavur|Female|B.Tech
+STU240658|Nirmal Singh|24REG0658|Tamil|III Year|D|nirmal.658@kgcas.com|9867193361|A-|07/04/2001|Pudukkottai|Male|B.A.
+STU240659|Jayant Reddy|24REG0659|Mechanical Engineering|IV Year|D|jayant.659@kgcas.com|9864513272|O+|13/09/2004|Cuddalore|Male|M.E.
+STU240660|Karthik Raman|24REG0660|Mathematics|I Year|A|karthik.660@kgcas.com|9898037432|AB-|07/06/2002|Salem|Male|B.Sc.
+STU240661|Harikrishnan Vel|24REG0661|English|II Year|B|harikrishnan.661@kgcas.com|9887961457|A-|28/02/2005|Nagercoil|Male|B.A.
+STU240662|Pranav Kannan|24REG0662|Civil Engineering|I Year|B|pranav.662@kgcas.com|9829112599|O+|22/10/2003|Villupuram|Male|B.E.
+STU240663|Sanjay Arasu|24REG0663|Computer Science|II Year|D|sanjay.663@kgcas.com|9815533696|B-|11/04/2005|Namakkal|Male|B.E.
+STU240664|Sangeetha Gopal|24REG0664|Information Technology|III Year|D|sangeetha.664@kgcas.com|9893642984|A-|16/07/2005|Karur|Female|B.Tech
+STU240665|Gautam Nath|24REG0665|Cyber Security|IV Year|D|gautam.665@kgcas.com|9835428161|B+|15/05/2002|Thoothukudi|Male|B.Tech
+STU240666|Chitra Verma|24REG0666|Mechanical Engineering|I Year|C|chitra.666@kgcas.com|9882504740|A+|03/05/2006|Ooty|Female|M.E.
+STU240667|Hari Nathan|24REG0667|Chemistry|III Year|A|hari.667@kgcas.com|9856061952|O-|16/04/2002|Vellore|Male|B.Sc.
+STU240668|Riya Murugan|24REG0668|Tamil|IV Year|C|riya.668@kgcas.com|9832750602|O-|24/03/2005|Pudukkottai|Female|B.A.
+STU240669|Vighnesh Shanmugam|24REG0669|Tamil|III Year|C|vighnesh.669@kgcas.com|9855136507|B-|01/02/2003|Karur|Male|M.A.
+STU240670|Lavanya Iyengar|24REG0670|Computer Science|II Year|B|lavanya.670@kgcas.com|9888608986|A-|10/11/2003|Kanchipuram|Female|MCA
+STU240671|Bala Nathan|24REG0671|Mathematics|IV Year|C|bala.671@kgcas.com|9831837346|A-|01/01/2006|Ooty|Male|B.Sc.
+STU240672|Amrit Mani|24REG0672|Tamil|I Year|B|amrit.672@kgcas.com|9819345589|B+|19/11/2001|Ariyalur|Male|M.A.
+STU240673|Sarath Pillai|24REG0673|Tamil|III Year|D|sarath.673@kgcas.com|9820470306|A-|23/12/2004|Virudhunagar|Male|B.A.
+STU240674|Rajesh Nair|24REG0674|Cyber Security|III Year|B|rajesh.674@kgcas.com|9816795270|O-|16/09/2002|Dharmapuri|Male|B.E.
+STU240675|Jothika Velu|24REG0675|Information Technology|II Year|D|jothika.675@kgcas.com|9855240947|A+|07/09/2006|Tiruvarur|Female|B.Tech
+STU240676|Anil Reddy|24REG0676|Electronics & Comm.|IV Year|A|anil.676@kgcas.com|9885941307|O-|11/01/2005|Villupuram|Male|B.E.
+STU240677|Eswari Ganesan|24REG0677|Business Admin|I Year|D|eswari.677@kgcas.com|9889585755|B+|21/04/2001|Vellore|Female|MBA
+STU240678|Saraswathi Nair|24REG0678|Information Technology|III Year|C|saraswathi.678@kgcas.com|9826692593|AB+|22/08/2005|Coimbatore|Female|MCA
+STU240679|Rohan Arasu|24REG0679|Computer Science|II Year|C|rohan.679@kgcas.com|9881437747|B+|01/06/2006|Cuddalore|Male|B.E.
+STU240680|Sumathi Vel|24REG0680|Physics|I Year|D|sumathi.680@kgcas.com|9845759037|O+|25/07/2002|Chennai|Female|B.Sc.
+STU240681|Oviya Selvan|24REG0681|Information Technology|III Year|C|oviya.681@kgcas.com|9849892015|B-|28/01/2002|Perambalur|Female|B.Tech
+STU240682|Kanimozhi Das|24REG0682|Civil Engineering|III Year|A|kanimozhi.682@kgcas.com|9887370234|A+|18/11/2002|Theni|Female|B.E.
+STU240683|Anish Rangan|24REG0683|English|III Year|D|anish.683@kgcas.com|9823268893|AB-|17/01/2006|Thanjavur|Male|M.A.
+STU240684|Sarath Subramanian|24REG0684|Physics|III Year|B|sarath.684@kgcas.com|9833034744|O+|04/12/2006|Pudukkottai|Male|B.Sc.
+STU240685|Tamilselvi Gopal|24REG0685|Physics|III Year|B|tamilselvi.685@kgcas.com|9862091236|AB-|24/06/2005|Nagercoil|Female|M.Sc.
+STU240686|Priya Bose|24REG0686|Information Technology|IV Year|B|priya.686@kgcas.com|9867232807|B+|11/11/2004|Salem|Female|B.E.
+STU240687|Kavitha Ganesan|24REG0687|Computer Science|IV Year|B|kavitha.687@kgcas.com|9868928582|A-|24/04/2006|Tiruppur|Female|MCA
+STU240688|Bharathi Sundaram|24REG0688|Mechanical Engineering|IV Year|D|bharathi.688@kgcas.com|9890256453|O+|04/05/2003|Coimbatore|Female|M.E.
+STU240689|Durga Sundaram|24REG0689|Chemistry|II Year|B|durga.689@kgcas.com|9857616641|AB+|26/08/2003|Erode|Female|B.Sc.
+STU240690|Sarath Murugan|24REG0690|Business Admin|II Year|A|sarath.690@kgcas.com|9842747320|AB-|09/06/2006|Ooty|Male|MBA
+STU240691|Kirthana Gupta|24REG0691|AI & Data Science|III Year|D|kirthana.691@kgcas.com|9898563122|A+|10/06/2006|Pollachi|Female|B.Tech
+STU240692|Rohan Kumar|24REG0692|Electrical & Electronics|IV Year|D|rohan.692@kgcas.com|9821151972|AB-|06/02/2001|Kumbakonam|Male|B.E.
+STU240693|Shankar Arasu|24REG0693|Mechanical Engineering|IV Year|D|shankar.693@kgcas.com|9821047655|AB-|11/09/2006|Kanchipuram|Male|M.E.
+STU240694|Gautam Gopal|24REG0694|Electronics & Comm.|I Year|B|gautam.694@kgcas.com|9830329721|A+|10/12/2005|Ariyalur|Male|B.E.
+STU240695|Rajesh Gopal|24REG0695|AI & Data Science|II Year|D|rajesh.695@kgcas.com|9839042051|A-|12/12/2003|Dindigul|Male|B.E.
+STU240696|Nandhini Thevar|24REG0696|Civil Engineering|IV Year|A|nandhini.696@kgcas.com|9852572843|AB+|21/03/2002|Namakkal|Female|B.E.
+STU240697|Aditya Nathan|24REG0697|Electronics & Comm.|II Year|B|aditya.697@kgcas.com|9877129515|AB+|01/08/2002|Virudhunagar|Male|B.E.
+STU240698|Jayanth Varma|24REG0698|Civil Engineering|III Year|A|jayanth.698@kgcas.com|9833252785|AB-|13/11/2004|Coimbatore|Male|B.E.
+STU240699|Divya Kannan|24REG0699|Electronics & Comm.|IV Year|C|divya.699@kgcas.com|9849665098|O+|12/03/2001|Madurai|Female|B.E.
+STU240700|Anish Kannan|24REG0700|AI & Data Science|I Year|D|anish.700@kgcas.com|9867281358|O+|05/07/2002|Ooty|Male|B.Tech
+STU240701|Karthik Moorthy|24REG0701|Electronics & Comm.|IV Year|D|karthik.701@kgcas.com|9840123372|B+|08/03/2003|Ariyalur|Male|B.E.
+STU240702|Jeeva Pillai|24REG0702|Mathematics|III Year|A|jeeva.702@kgcas.com|9885528560|A-|06/05/2001|Ramanathapuram|Male|M.Sc.
+STU240703|Chithra Shanmugam|24REG0703|Civil Engineering|I Year|A|chithra.703@kgcas.com|9817430959|B-|25/06/2002|Madurai|Female|B.E.
+STU240704|Ravi Arasu|24REG0704|Electronics & Comm.|IV Year|A|ravi.704@kgcas.com|9865737076|B-|21/03/2005|Thoothukudi|Male|B.E.
+STU240705|Indira Sekar|24REG0705|Business Admin|IV Year|C|indira.705@kgcas.com|9820565284|A+|05/07/2005|Pollachi|Female|B.Com
+STU240706|Bharath Velu|24REG0706|Chemistry|I Year|D|bharath.706@kgcas.com|9831972232|O-|27/09/2005|Sivakasi|Male|M.Sc.
+STU240707|Padma Moorthy|24REG0707|Business Admin|IV Year|C|padma.707@kgcas.com|9869113124|A+|05/12/2006|Kumbakonam|Female|MBA
+STU240708|Nandini Bose|24REG0708|Electrical & Electronics|II Year|B|nandini.708@kgcas.com|9896243419|A-|06/03/2004|Hosur|Female|B.E.
+STU240709|Radhika Sekar|24REG0709|Commerce|III Year|A|radhika.709@kgcas.com|9831106216|AB-|12/09/2006|Ariyalur|Female|B.Com
+STU240710|Karthik Pillai|24REG0710|Chemistry|IV Year|D|karthik.710@kgcas.com|9880111659|O+|14/02/2005|Pollachi|Male|B.Sc.
+STU240711|Yamuna Varma|24REG0711|Mechanical Engineering|IV Year|D|yamuna.711@kgcas.com|9817645514|B-|24/03/2005|Dharmapuri|Female|B.E.
+STU240712|Amrit Chand|24REG0712|Information Technology|IV Year|B|amrit.712@kgcas.com|9869813293|AB-|17/04/2002|Nagercoil|Male|B.E.
+STU240713|Siva Nathan|24REG0713|Commerce|I Year|B|siva.713@kgcas.com|9816830396|O+|12/09/2003|Kanchipuram|Male|M.Com
+STU240714|Sriram Mehta|24REG0714|Electronics & Comm.|III Year|C|sriram.714@kgcas.com|9891840199|AB-|21/03/2006|Villupuram|Male|B.E.
+STU240715|Madhan Raj|24REG0715|Civil Engineering|I Year|C|madhan.715@kgcas.com|9826708161|B+|18/05/2002|Nagapattinam|Male|B.E.
+STU240716|Raghu Narayanan|24REG0716|Electronics & Comm.|II Year|C|raghu.716@kgcas.com|9812859832|B+|17/10/2001|Trichy|Male|B.E.
+STU240717|Radhika Sundaram|24REG0717|Tamil|I Year|D|radhika.717@kgcas.com|9861977639|AB-|14/03/2006|Ooty|Female|B.A.
+STU240718|Amrit Raja|24REG0718|Electronics & Comm.|I Year|D|amrit.718@kgcas.com|9819816351|O-|12/03/2003|Pollachi|Male|B.Tech
+STU240719|Vishal Kannan|24REG0719|English|IV Year|B|vishal.719@kgcas.com|9833547363|O-|15/08/2001|Hosur|Male|B.A.
+STU240720|Mithra Kumar|24REG0720|Electronics & Comm.|I Year|D|mithra.720@kgcas.com|9895357487|O-|10/05/2003|Erode|Male|B.Tech
+STU240721|Jayanth Bose|24REG0721|Information Technology|IV Year|A|jayanth.721@kgcas.com|9856148042|B+|22/04/2004|Tiruvarur|Male|B.Tech
+STU240722|Balaji Patel|24REG0722|AI & Data Science|I Year|A|balaji.722@kgcas.com|9884990368|O-|13/06/2003|Vellore|Male|B.E.
+STU240723|Navin Iyer|24REG0723|Business Admin|IV Year|C|navin.723@kgcas.com|9867493797|B-|02/12/2005|Karur|Male|B.Com
+STU240724|Gowtham Venkatesh|24REG0724|Business Admin|IV Year|C|gowtham.724@kgcas.com|9883189312|AB-|16/10/2002|Erode|Male|MBA
+STU240725|Durga Das|24REG0725|Chemistry|III Year|A|durga.725@kgcas.com|9818884615|O-|24/09/2004|Kumbakonam|Female|M.Sc.
+STU240726|Chithra Pillai|24REG0726|Chemistry|IV Year|C|chithra.726@kgcas.com|9853322258|A-|02/08/2002|Hosur|Female|B.Sc.
+STU240727|Chandra Nair|24REG0727|Computer Science|IV Year|A|chandra.727@kgcas.com|9887338515|AB+|12/04/2001|Sivakasi|Male|B.E.
+STU240728|Suresh Raman|24REG0728|Tamil|I Year|D|suresh.728@kgcas.com|9818510502|B-|13/12/2005|Tirunelveli|Male|B.A.
+STU240729|Sunil Nair|24REG0729|Computer Science|II Year|D|sunil.729@kgcas.com|9821917425|O+|09/03/2001|Thoothukudi|Male|MCA
+STU240730|Siva Nath|24REG0730|Tamil|III Year|D|siva.730@kgcas.com|9878783169|AB+|09/06/2001|Ramanathapuram|Male|B.A.
+STU240731|Radhika Narayanan|24REG0731|English|IV Year|B|radhika.731@kgcas.com|9845584215|O+|02/09/2003|Trichy|Female|M.A.
+STU240732|Jayasree Patel|24REG0732|English|III Year|A|jayasree.732@kgcas.com|9813671876|O+|06/01/2001|Trichy|Female|B.A.
+STU240733|Mythili Verma|24REG0733|Physics|IV Year|A|mythili.733@kgcas.com|9876362796|O-|19/12/2004|Sivakasi|Female|B.Sc.
+STU240734|Eswari Arasu|24REG0734|AI & Data Science|IV Year|D|eswari.734@kgcas.com|9857509273|O+|05/10/2006|Dindigul|Female|B.E.
+STU240735|Tara Singh|24REG0735|English|III Year|D|tara.735@kgcas.com|9886877827|A-|04/08/2005|Dharmapuri|Female|M.A.
+STU240736|Swetha Sharma|24REG0736|Mechanical Engineering|II Year|A|swetha.736@kgcas.com|9821829791|AB-|17/02/2003|Cuddalore|Female|B.E.
+STU240737|Naveen Selvan|24REG0737|Civil Engineering|I Year|A|naveen.737@kgcas.com|9888439579|B+|14/03/2001|Nagercoil|Male|M.E.
+STU240738|Udhay Mani|24REG0738|Physics|III Year|D|udhay.738@kgcas.com|9890754660|A-|21/08/2002|Nagercoil|Male|B.Sc.
+STU240739|Oviya Velu|24REG0739|Computer Science|II Year|A|oviya.739@kgcas.com|9838260450|AB+|02/10/2001|Vellore|Female|B.E.
+STU240740|Shankar Raja|24REG0740|Commerce|III Year|C|shankar.740@kgcas.com|9886120440|O-|21/06/2003|Dindigul|Male|B.Com
+STU240741|Kala Pillai|24REG0741|Computer Science|III Year|C|kala.741@kgcas.com|9820373267|O-|16/09/2001|Pudukkottai|Female|MCA
+STU240742|Nirmal Pandiyan|24REG0742|English|III Year|A|nirmal.742@kgcas.com|9863199589|B+|26/04/2005|Dindigul|Male|B.A.
+STU240743|Anil Mani|24REG0743|Electrical & Electronics|II Year|D|anil.743@kgcas.com|9846811440|A-|17/02/2002|Dharmapuri|Male|B.E.
+STU240744|Yashwanth Kannan|24REG0744|Electrical & Electronics|II Year|A|yashwanth.744@kgcas.com|9835130646|AB+|02/09/2004|Tirunelveli|Male|B.E.
+STU240745|Aishwarya Kumar|24REG0745|Tamil|III Year|C|aishwarya.745@kgcas.com|9813297336|AB+|04/12/2004|Virudhunagar|Female|M.A.
+STU240746|Akash Mani|24REG0746|Information Technology|IV Year|D|akash.746@kgcas.com|9819370776|B-|09/01/2006|Perambalur|Male|B.E.
+STU240747|Nithya Raj|24REG0747|Cyber Security|IV Year|C|nithya.747@kgcas.com|9815712578|B-|05/10/2004|Theni|Female|B.Tech
+STU240748|Usha Moorthy|24REG0748|Chemistry|II Year|A|usha.748@kgcas.com|9827657856|B+|15/04/2002|Karur|Female|B.Sc.
+STU240749|Anil Narayanan|24REG0749|AI & Data Science|IV Year|C|anil.749@kgcas.com|9816495135|B-|25/10/2001|Nagapattinam|Male|B.E.
+STU240750|Yokesh Iyer|24REG0750|Tamil|II Year|A|yokesh.750@kgcas.com|9863050320|B-|12/07/2001|Dindigul|Male|B.A.
+STU240751|Pooja Murugan|24REG0751|Tamil|II Year|C|pooja.751@kgcas.com|9863699299|B-|07/08/2004|Vellore|Female|M.A.
+STU240752|Lakshmi Verma|24REG0752|AI & Data Science|III Year|A|lakshmi.752@kgcas.com|9842308201|A+|01/08/2004|Pollachi|Female|B.E.
+STU240753|Jayanth Swamy|24REG0753|Mathematics|II Year|A|jayanth.753@kgcas.com|9853455042|A+|03/03/2006|Sivakasi|Male|B.Sc.
+STU240754|Selvi Muthu|24REG0754|Computer Science|I Year|A|selvi.754@kgcas.com|9899533220|O-|22/09/2002|Dharmapuri|Female|MCA
+STU240755|Raghu Kannan|24REG0755|Information Technology|III Year|D|raghu.755@kgcas.com|9831450457|A-|14/01/2002|Tiruvarur|Male|B.Tech
+STU240756|Revathi Subramanian|24REG0756|Civil Engineering|IV Year|A|revathi.756@kgcas.com|9822672227|A+|18/08/2003|Krishnagiri|Female|B.E.
+STU240757|Mohana Gopal|24REG0757|Electronics & Comm.|I Year|D|mohana.757@kgcas.com|9877487249|B-|17/10/2003|Ramanathapuram|Female|B.E.
+STU240758|Elakiya Gupta|24REG0758|Electronics & Comm.|I Year|B|elakiya.758@kgcas.com|9838434674|A-|22/08/2002|Ramanathapuram|Female|B.Tech
+STU240759|Dharan Raja|24REG0759|Physics|I Year|B|dharan.759@kgcas.com|9820584065|A-|12/01/2004|Namakkal|Male|M.Sc.
+STU240760|Jeeva Sharma|24REG0760|Electrical & Electronics|IV Year|C|jeeva.760@kgcas.com|9874726590|O-|25/01/2002|Tiruppur|Male|B.E.
+STU240761|Shalini Nath|24REG0761|Cyber Security|IV Year|A|shalini.761@kgcas.com|9850644771|B+|23/11/2002|Dindigul|Female|B.E.
+STU240762|Radha Reddy|24REG0762|Information Technology|I Year|C|radha.762@kgcas.com|9827947279|O-|26/06/2003|Tirunelveli|Female|B.E.
+STU240763|Mohan Ganesan|24REG0763|Tamil|IV Year|D|mohan.763@kgcas.com|9896099607|B+|12/02/2006|Nagercoil|Male|M.A.
+STU240764|Sanjay Shanmugam|24REG0764|Business Admin|II Year|B|sanjay.764@kgcas.com|9867700479|A-|16/11/2003|Ramanathapuram|Male|B.Com
+STU240765|Aarthi Shanmugam|24REG0765|Physics|I Year|A|aarthi.765@kgcas.com|9865545991|B+|05/10/2003|Mayiladuthurai|Female|B.Sc.
+STU240766|Harini Mehta|24REG0766|Mathematics|I Year|C|harini.766@kgcas.com|9882161937|A+|28/08/2002|Coimbatore|Female|B.Sc.
+STU240767|Nandini Varma|24REG0767|Business Admin|II Year|D|nandini.767@kgcas.com|9871014165|B+|14/10/2005|Thanjavur|Female|MBA
+STU240768|Jayasree Bose|24REG0768|Tamil|III Year|B|jayasree.768@kgcas.com|9890199035|A+|16/07/2006|Madurai|Female|M.A.
+STU240769|Yokesh Velu|24REG0769|Mechanical Engineering|III Year|A|yokesh.769@kgcas.com|9877757370|B-|16/05/2004|Karur|Male|B.E.
+STU240770|Aarthi Nair|24REG0770|Physics|IV Year|C|aarthi.770@kgcas.com|9812603188|O+|23/11/2006|Ramanathapuram|Female|M.Sc.
+STU240771|Navin Mani|24REG0771|AI & Data Science|IV Year|B|navin.771@kgcas.com|9890694326|AB-|23/12/2002|Madurai|Male|B.E.
+STU240772|Vinoth Muthu|24REG0772|Information Technology|III Year|D|vinoth.772@kgcas.com|9895888787|B+|21/01/2001|Namakkal|Male|B.E.
+STU240773|Kala Iyer|24REG0773|Commerce|II Year|A|kala.773@kgcas.com|9889266487|O-|04/04/2006|Dindigul|Female|M.Com
+STU240774|Durga Kumar|24REG0774|Computer Science|IV Year|A|durga.774@kgcas.com|9887511401|A-|17/05/2004|Coimbatore|Female|B.E.
+STU240775|Niranjana Narayanan|24REG0775|Tamil|II Year|B|niranjana.775@kgcas.com|9848611480|B+|16/08/2004|Pudukkottai|Female|B.A.
+STU240776|Bharathi Kumar|24REG0776|AI & Data Science|I Year|D|bharathi.776@kgcas.com|9825537034|O-|11/07/2003|Ramanathapuram|Female|B.E.
+STU240777|Latha Nair|24REG0777|Physics|I Year|D|latha.777@kgcas.com|9865529125|O-|11/02/2005|Kumbakonam|Female|B.Sc.
+STU240778|Dhinesh Raja|24REG0778|Electronics & Comm.|III Year|D|dhinesh.778@kgcas.com|9822321277|B-|14/05/2003|Pollachi|Male|B.E.
+STU240779|Navin Nathan|24REG0779|Civil Engineering|IV Year|B|navin.779@kgcas.com|9864476923|B-|06/05/2003|Pollachi|Male|M.E.
+STU240780|Uma Pandiyan|24REG0780|AI & Data Science|IV Year|C|uma.780@kgcas.com|9882152578|O-|25/07/2004|Dindigul|Female|B.E.
+STU240781|Durga Chand|24REG0781|AI & Data Science|III Year|D|durga.781@kgcas.com|9858365105|A+|20/12/2003|Nagercoil|Female|B.E.
+STU240782|Swetha Pillai|24REG0782|Commerce|III Year|D|swetha.782@kgcas.com|9852114277|AB+|10/09/2005|Thanjavur|Female|B.Com
+STU240783|Hari Chandra|24REG0783|Electrical & Electronics|I Year|B|hari.783@kgcas.com|9899033513|O-|05/04/2005|Pudukkottai|Male|B.E.
+STU240784|Vaishnavi Moorthy|24REG0784|Business Admin|II Year|B|vaishnavi.784@kgcas.com|9835944028|AB-|22/11/2005|Perambalur|Female|B.Com
+STU240785|Kumar Raja|24REG0785|Tamil|III Year|D|kumar.785@kgcas.com|9882073361|A-|18/11/2006|Vellore|Male|B.A.
+STU240786|Vimal Patel|24REG0786|Cyber Security|III Year|C|vimal.786@kgcas.com|9872462327|AB+|05/09/2001|Villupuram|Male|B.Tech
+STU240787|Akshaya Chandra|24REG0787|Tamil|I Year|B|akshaya.787@kgcas.com|9876977009|B-|24/11/2003|Tirunelveli|Female|M.A.
+STU240788|Sachin Das|24REG0788|Information Technology|II Year|C|sachin.788@kgcas.com|9834515448|O-|03/05/2006|Krishnagiri|Male|MCA
+STU240789|Kala Patel|24REG0789|Chemistry|III Year|B|kala.789@kgcas.com|9851134204|AB+|07/04/2002|Tiruvarur|Female|M.Sc.
+STU240790|Charumathi Mehta|24REG0790|Computer Science|IV Year|B|charumathi.790@kgcas.com|9855014537|A+|21/08/2003|Hosur|Female|MCA
+STU240791|Charumathi Murugan|24REG0791|Tamil|III Year|B|charumathi.791@kgcas.com|9856251152|A+|24/03/2006|Pollachi|Female|B.A.
+STU240792|Ezhilarasi Arasu|24REG0792|Electronics & Comm.|III Year|D|ezhilarasi.792@kgcas.com|9872464340|B+|09/11/2001|Vellore|Female|B.E.
+STU240793|Amudha Raj|24REG0793|Cyber Security|II Year|D|amudha.793@kgcas.com|9811006901|A+|13/07/2006|Ariyalur|Female|B.Tech
+STU240794|Surya Swamy|24REG0794|Commerce|II Year|B|surya.794@kgcas.com|9825657324|AB-|07/10/2004|Nagercoil|Male|M.Com
+STU240795|Jayasree Shanmugam|24REG0795|Electrical & Electronics|III Year|A|jayasree.795@kgcas.com|9850674548|AB-|18/10/2003|Virudhunagar|Female|B.E.
+STU240796|Sathish Muthu|24REG0796|Mathematics|IV Year|D|sathish.796@kgcas.com|9863230047|AB+|05/05/2002|Tirunelveli|Male|M.Sc.
+STU240797|Ravi Sharma|24REG0797|Mathematics|III Year|A|ravi.797@kgcas.com|9850639043|A+|05/02/2006|Hosur|Male|M.Sc.
+STU240798|Logesh Pillai|24REG0798|Mathematics|I Year|A|logesh.798@kgcas.com|9868679077|AB+|23/04/2002|Dharmapuri|Male|B.Sc.
+STU240799|Yoga Nath|24REG0799|Physics|III Year|C|yoga.799@kgcas.com|9863270587|AB-|05/06/2004|Dharmapuri|Female|B.Sc.
+STU240800|Aakash Murugan|24REG0800|Mathematics|I Year|C|aakash.800@kgcas.com|9895122294|O-|07/11/2004|Krishnagiri|Male|M.Sc.
+STU240801|Suganya Singh|24REG0801|Cyber Security|III Year|B|suganya.801@kgcas.com|9828796555|O+|18/12/2004|Ooty|Female|B.Tech
+STU240802|Siva Verma|24REG0802|Information Technology|IV Year|B|siva.802@kgcas.com|9854165132|B-|28/05/2002|Thanjavur|Male|MCA
+STU240803|Gayathri Sundaram|24REG0803|Physics|III Year|A|gayathri.803@kgcas.com|9880615064|O+|21/09/2001|Chennai|Female|M.Sc.
+STU240804|Jayasree Thevar|24REG0804|Tamil|III Year|A|jayasree.804@kgcas.com|9839601429|O-|04/03/2003|Theni|Female|M.A.
+STU240805|Pranav Kannan|24REG0805|Tamil|IV Year|A|pranav.805@kgcas.com|9894010115|AB+|20/05/2006|Theni|Male|B.A.
+STU240806|Amudha Narayanan|24REG0806|Commerce|IV Year|A|amudha.806@kgcas.com|9814120335|B-|20/01/2003|Tiruvarur|Female|B.Com
+STU240807|Vighnesh Bose|24REG0807|Mathematics|II Year|B|vighnesh.807@kgcas.com|9885307980|O+|20/12/2001|Dindigul|Male|M.Sc.
+STU240808|Akshaya Moorthy|24REG0808|Business Admin|I Year|A|akshaya.808@kgcas.com|9857646507|O-|05/08/2003|Madurai|Female|B.Com
+STU240809|Deepa Chandra|24REG0809|Commerce|II Year|A|deepa.809@kgcas.com|9893586167|AB-|21/11/2002|Pudukkottai|Female|M.Com
+STU240810|Durga Chand|24REG0810|Physics|II Year|C|durga.810@kgcas.com|9880684306|O-|23/04/2001|Kanchipuram|Female|M.Sc.
+STU240811|Devi Babu|24REG0811|Computer Science|II Year|C|devi.811@kgcas.com|9843649343|AB-|06/02/2001|Vellore|Female|B.Tech
+STU240812|Iniyan Sundaram|24REG0812|Cyber Security|III Year|C|iniyan.812@kgcas.com|9845404417|B+|14/10/2003|Virudhunagar|Male|B.E.
+STU240813|Feroz Gupta|24REG0813|AI & Data Science|II Year|B|feroz.813@kgcas.com|9817174338|O+|22/02/2001|Ooty|Male|B.E.
+STU240814|Kalyan Sekar|24REG0814|Electronics & Comm.|I Year|A|kalyan.814@kgcas.com|9845527663|A-|22/03/2003|Kumbakonam|Male|B.E.
+STU240815|Aarthi Das|24REG0815|Business Admin|IV Year|C|aarthi.815@kgcas.com|9824334508|AB+|25/04/2002|Madurai|Female|B.Com
+STU240816|Mithra Sundaram|24REG0816|Electrical & Electronics|I Year|B|mithra.816@kgcas.com|9865690543|AB-|10/07/2002|Pudukkottai|Male|B.E.
+STU240817|Yokesh Muthu|24REG0817|Electrical & Electronics|II Year|C|yokesh.817@kgcas.com|9821132317|AB-|23/11/2006|Vellore|Male|B.Tech
+STU240818|Jothika Gopal|24REG0818|Tamil|I Year|B|jothika.818@kgcas.com|9828563064|A-|19/10/2001|Erode|Female|M.A.
+STU240819|Varalakshmi Arasu|24REG0819|Computer Science|III Year|A|varalakshmi.819@kgcas.com|9828934289|B-|04/07/2004|Tiruvarur|Female|MCA
+STU240820|Iniyan Verma|24REG0820|AI & Data Science|II Year|B|iniyan.820@kgcas.com|9853034976|AB+|11/07/2004|Villupuram|Male|B.Tech
+STU240821|Gomathi Das|24REG0821|Computer Science|II Year|D|gomathi.821@kgcas.com|9866683097|AB+|24/01/2003|Dindigul|Female|B.E.
+STU240822|Mohana Singh|24REG0822|English|IV Year|C|mohana.822@kgcas.com|9868443222|O+|09/01/2005|Trichy|Female|B.A.
+STU240823|Pavan Nathan|24REG0823|English|III Year|C|pavan.823@kgcas.com|9847170028|A-|19/06/2006|Krishnagiri|Male|B.A.
+STU240824|Hema Chand|24REG0824|Mathematics|II Year|D|hema.824@kgcas.com|9887557342|A-|03/04/2001|Sivakasi|Female|B.Sc.
+STU240825|Keerthi Singh|24REG0825|Mechanical Engineering|II Year|A|keerthi.825@kgcas.com|9810018118|O+|24/10/2006|Pudukkottai|Female|M.E.
+STU240826|Jagan Gopal|24REG0826|Business Admin|IV Year|A|jagan.826@kgcas.com|9849985254|A+|03/05/2005|Nagercoil|Male|B.Com
+STU240827|Aravind Shanmugam|24REG0827|Cyber Security|II Year|A|aravind.827@kgcas.com|9850390014|A+|03/02/2003|Ramanathapuram|Male|B.Tech
+STU240828|Jagan Kumar|24REG0828|Electronics & Comm.|III Year|B|jagan.828@kgcas.com|9822291977|O+|20/09/2006|Pollachi|Male|B.E.
+STU240829|Abinaya Venkatesh|24REG0829|Computer Science|I Year|B|abinaya.829@kgcas.com|9878968184|AB+|21/08/2005|Namakkal|Female|B.E.
+STU240830|Rajesh Rangan|24REG0830|Cyber Security|III Year|B|rajesh.830@kgcas.com|9860252363|O+|26/05/2002|Salem|Male|B.Tech
+STU240831|Sathya Chandra|24REG0831|Physics|II Year|A|sathya.831@kgcas.com|9819431830|B+|22/10/2004|Karur|Female|M.Sc.
+STU240832|Abhinav Narayanan|24REG0832|Chemistry|III Year|D|abhinav.832@kgcas.com|9820179835|O-|07/08/2006|Namakkal|Male|B.Sc.
+STU240833|Abinaya Bose|24REG0833|AI & Data Science|II Year|A|abinaya.833@kgcas.com|9876235016|A-|20/11/2005|Kumbakonam|Female|B.Tech
+STU240834|Yamuna Vel|24REG0834|Commerce|IV Year|C|yamuna.834@kgcas.com|9894053093|A-|07/03/2002|Kumbakonam|Female|M.Com
+STU240835|Pavan Devi|24REG0835|Electronics & Comm.|I Year|C|pavan.835@kgcas.com|9845464294|AB+|16/09/2006|Dindigul|Male|B.Tech
+STU240836|Priya Gopal|24REG0836|Mechanical Engineering|I Year|A|priya.836@kgcas.com|9865844056|AB+|23/05/2002|Virudhunagar|Female|M.E.
+STU240837|Nandini Singh|24REG0837|English|IV Year|B|nandini.837@kgcas.com|9895394803|A-|08/09/2003|Theni|Female|B.A.
+STU240838|Revathi Gupta|24REG0838|Electronics & Comm.|I Year|C|revathi.838@kgcas.com|9895445099|B+|08/01/2003|Dharmapuri|Female|B.E.
+STU240839|Udhay Selvan|24REG0839|Information Technology|IV Year|D|udhay.839@kgcas.com|9852509425|O-|23/01/2005|Mayiladuthurai|Male|B.E.
+STU240840|Aditya Mani|24REG0840|English|III Year|C|aditya.840@kgcas.com|9895440051|O-|16/02/2004|Virudhunagar|Male|B.A.
+STU240841|Elakiya Rangan|24REG0841|Cyber Security|I Year|B|elakiya.841@kgcas.com|9822365984|A-|28/05/2004|Pudukkottai|Female|B.E.
+STU240842|Lavanya Nath|24REG0842|Business Admin|III Year|D|lavanya.842@kgcas.com|9862082599|B-|23/11/2006|Dharmapuri|Female|MBA
+STU240843|Akash Nair|24REG0843|Mechanical Engineering|I Year|D|akash.843@kgcas.com|9862240418|O+|14/08/2001|Nagercoil|Male|B.E.
+STU240844|Jayant Das|24REG0844|Cyber Security|II Year|A|jayant.844@kgcas.com|9847250715|A+|02/09/2005|Chennai|Male|B.E.
+STU240845|Sunil Moorthy|24REG0845|Mechanical Engineering|IV Year|C|sunil.845@kgcas.com|9873086979|B-|12/08/2006|Cuddalore|Male|B.E.
+STU240846|Bharathi Singh|24REG0846|Civil Engineering|I Year|B|bharathi.846@kgcas.com|9865829457|B+|25/07/2002|Tirunelveli|Female|B.E.
+STU240847|Padma Nathan|24REG0847|Chemistry|III Year|D|padma.847@kgcas.com|9899876730|AB+|25/09/2004|Theni|Female|B.Sc.
+STU240848|Dhanalakshmi Pillai|24REG0848|Cyber Security|I Year|C|dhanalakshmi.848@kgcas.com|9875865157|AB-|17/05/2006|Thoothukudi|Female|B.Tech
+STU240849|Sachin Pillai|24REG0849|Electronics & Comm.|III Year|A|sachin.849@kgcas.com|9820988618|AB+|13/09/2005|Dindigul|Male|B.E.
+STU240850|Kalyan Nathan|24REG0850|Mathematics|I Year|A|kalyan.850@kgcas.com|9898743772|AB-|12/10/2002|Erode|Male|B.Sc.
+STU240851|Saraswathi Patel|24REG0851|Mechanical Engineering|III Year|D|saraswathi.851@kgcas.com|9871645585|A+|24/06/2002|Namakkal|Female|B.E.
+STU240852|Dhanalakshmi Mani|24REG0852|Tamil|IV Year|C|dhanalakshmi.852@kgcas.com|9894367990|B-|06/11/2001|Perambalur|Female|M.A.
+STU240853|Preethi Mehta|24REG0853|Physics|III Year|B|preethi.853@kgcas.com|9865422335|A-|02/05/2004|Thanjavur|Female|B.Sc.
+STU240854|Yamuna Vel|24REG0854|AI & Data Science|I Year|B|yamuna.854@kgcas.com|9897565578|AB+|20/09/2001|Villupuram|Female|B.E.
+STU240855|Lohith Das|24REG0855|Business Admin|IV Year|A|lohith.855@kgcas.com|9821266732|O+|28/04/2001|Chennai|Male|B.Com
+STU240856|Bharathi Pillai|24REG0856|English|IV Year|A|bharathi.856@kgcas.com|9849753592|O+|11/06/2005|Thoothukudi|Female|B.A.
+STU240857|Pavan Varma|24REG0857|Cyber Security|II Year|C|pavan.857@kgcas.com|9831060431|B-|16/03/2005|Karur|Male|B.E.
+STU240858|Thenmozhi Devi|24REG0858|Cyber Security|IV Year|A|thenmozhi.858@kgcas.com|9860228772|B+|05/08/2005|Pollachi|Female|B.Tech
+STU240859|Kanimozhi Verma|24REG0859|English|II Year|A|kanimozhi.859@kgcas.com|9820278383|AB-|14/01/2002|Mayiladuthurai|Female|B.A.
+STU240860|Janani Nathan|24REG0860|Tamil|IV Year|A|janani.860@kgcas.com|9820154560|B+|02/12/2005|Mayiladuthurai|Female|B.A.
+STU240861|Vinoth Das|24REG0861|Computer Science|II Year|C|vinoth.861@kgcas.com|9820667193|AB+|23/12/2005|Trichy|Male|B.E.
+STU240862|Sanjay Muthu|24REG0862|Civil Engineering|III Year|C|sanjay.862@kgcas.com|9813021214|A-|28/03/2002|Villupuram|Male|M.E.
+STU240863|Tharun Gupta|24REG0863|Physics|II Year|C|tharun.863@kgcas.com|9833584468|B-|04/06/2005|Perambalur|Male|M.Sc.
+STU240864|Abhinav Subramanian|24REG0864|Chemistry|III Year|C|abhinav.864@kgcas.com|9857162984|B+|28/08/2004|Nagapattinam|Male|M.Sc.
+STU240865|Charumathi Das|24REG0865|Electrical & Electronics|IV Year|D|charumathi.865@kgcas.com|9885721284|O-|17/02/2003|Tiruvarur|Female|B.Tech
+STU240866|Suresh Arasu|24REG0866|Civil Engineering|I Year|C|suresh.866@kgcas.com|9828862511|AB+|26/12/2004|Pollachi|Male|M.E.
+STU240867|Brindha Ganesan|24REG0867|Civil Engineering|I Year|B|brindha.867@kgcas.com|9854326986|AB+|02/01/2002|Nagercoil|Female|B.E.
+STU240868|Dharan Selvan|24REG0868|AI & Data Science|III Year|D|dharan.868@kgcas.com|9837285755|B+|20/07/2006|Perambalur|Male|B.Tech
+STU240869|Sunil Mani|24REG0869|Electronics & Comm.|I Year|C|sunil.869@kgcas.com|9877660320|AB+|07/08/2003|Salem|Male|B.E.
+STU240870|Vanitha Nath|24REG0870|Mechanical Engineering|III Year|B|vanitha.870@kgcas.com|9851425691|O+|04/03/2004|Kanchipuram|Female|M.E.
+STU240871|Rohan Sharma|24REG0871|Civil Engineering|IV Year|D|rohan.871@kgcas.com|9872886427|O+|23/12/2003|Perambalur|Male|B.E.
+STU240872|Amrit Gupta|24REG0872|Mathematics|II Year|C|amrit.872@kgcas.com|9843262966|AB-|20/06/2004|Thanjavur|Male|M.Sc.
+STU240873|Oviya Rao|24REG0873|Physics|I Year|A|oviya.873@kgcas.com|9847708231|B-|09/01/2001|Cuddalore|Female|M.Sc.
+STU240874|Aditya Bose|24REG0874|Computer Science|I Year|C|aditya.874@kgcas.com|9821984245|AB-|24/11/2004|Vellore|Male|MCA
+STU240875|Elakiya Devi|24REG0875|Commerce|II Year|B|elakiya.875@kgcas.com|9848328934|O-|20/11/2004|Perambalur|Female|M.Com
+STU240876|Madan Murugan|24REG0876|Mechanical Engineering|IV Year|B|madan.876@kgcas.com|9840301439|A-|10/10/2001|Vellore|Male|M.E.
+STU240877|Navin Narayanan|24REG0877|Business Admin|III Year|C|navin.877@kgcas.com|9828077484|B-|05/07/2003|Coimbatore|Male|MBA
+STU240878|Kanimozhi Iyengar|24REG0878|AI & Data Science|I Year|A|kanimozhi.878@kgcas.com|9819745128|AB-|13/03/2004|Tirunelveli|Female|B.Tech
+STU240879|Lavanya Sharma|24REG0879|English|IV Year|A|lavanya.879@kgcas.com|9859856657|B+|13/01/2001|Ramanathapuram|Female|M.A.
+STU240880|Gayathri Subramanian|24REG0880|Commerce|I Year|C|gayathri.880@kgcas.com|9828221427|O-|11/05/2006|Virudhunagar|Female|M.Com
+STU240881|Kumar Muthu|24REG0881|Electronics & Comm.|IV Year|C|kumar.881@kgcas.com|9891231574|A-|09/05/2005|Tirunelveli|Male|B.Tech
+STU240882|Elango Sundaram|24REG0882|Mathematics|II Year|D|elango.882@kgcas.com|9879652291|O+|14/06/2005|Perambalur|Male|M.Sc.
+STU240883|Aditya Narayanan|24REG0883|Physics|III Year|C|aditya.883@kgcas.com|9820551079|O-|20/05/2005|Tiruvarur|Male|B.Sc.
+STU240884|Karthik Rangan|24REG0884|AI & Data Science|III Year|A|karthik.884@kgcas.com|9889170512|A-|17/06/2005|Pudukkottai|Male|B.Tech
+STU240885|Varun Prasad|24REG0885|Electronics & Comm.|II Year|C|varun.885@kgcas.com|9896004922|B-|21/09/2003|Namakkal|Male|B.E.
+STU240886|Gokul Nathan|24REG0886|Business Admin|IV Year|C|gokul.886@kgcas.com|9825904877|AB-|22/02/2005|Nagercoil|Male|MBA
+STU240887|Krishna Kumar|24REG0887|Commerce|III Year|B|krishna.887@kgcas.com|9898407828|A-|14/12/2004|Tiruppur|Male|M.Com
+STU240888|Revathi Raja|24REG0888|Commerce|III Year|D|revathi.888@kgcas.com|9879216053|O+|15/03/2003|Pudukkottai|Female|M.Com
+STU240889|Vimal Swamy|24REG0889|Electronics & Comm.|III Year|D|vimal.889@kgcas.com|9865904527|A+|21/07/2002|Thanjavur|Male|B.E.
+STU240890|Kala Thevar|24REG0890|Chemistry|I Year|D|kala.890@kgcas.com|9834404536|O+|03/06/2006|Sivakasi|Female|B.Sc.
+STU240891|Dhanalakshmi Rao|24REG0891|Mathematics|I Year|A|dhanalakshmi.891@kgcas.com|9862389774|O-|06/12/2006|Tirunelveli|Female|M.Sc.
+STU240892|Elango Reddy|24REG0892|Chemistry|II Year|B|elango.892@kgcas.com|9887584892|O-|09/11/2002|Tirunelveli|Male|M.Sc.
+STU240893|Anish Rao|24REG0893|Tamil|II Year|A|anish.893@kgcas.com|9866965420|B+|12/04/2003|Pudukkottai|Male|B.A.
+STU240894|Aakash Iyer|24REG0894|Civil Engineering|I Year|D|aakash.894@kgcas.com|9821172542|O-|18/03/2002|Pollachi|Male|B.E.
+STU240895|Lakshman Velu|24REG0895|Physics|II Year|A|lakshman.895@kgcas.com|9892873441|A+|03/02/2002|Trichy|Male|B.Sc.
+STU240896|Hemalatha Sundaram|24REG0896|AI & Data Science|II Year|B|hemalatha.896@kgcas.com|9827936984|AB-|10/06/2004|Thanjavur|Female|B.Tech
+STU240897|Yuvan Reddy|24REG0897|Information Technology|IV Year|D|yuvan.897@kgcas.com|9863740268|O-|02/04/2001|Perambalur|Male|B.E.
+STU240898|Sunil Das|24REG0898|Information Technology|III Year|D|sunil.898@kgcas.com|9843255997|B+|14/06/2004|Tiruvarur|Male|MCA
+STU240899|Balaji Sharma|24REG0899|Electronics & Comm.|I Year|D|balaji.899@kgcas.com|9879388773|B+|23/10/2003|Karur|Male|B.E.
+STU240900|Yoga Pandiyan|24REG0900|Information Technology|III Year|C|yoga.900@kgcas.com|9881665465|B-|10/07/2004|Theni|Female|B.E.
+STU240901|Indira Ganesan|24REG0901|Business Admin|III Year|B|indira.901@kgcas.com|9843843448|O-|16/02/2002|Kanchipuram|Female|MBA
+STU240902|Eswari Murugan|24REG0902|Information Technology|III Year|D|eswari.902@kgcas.com|9815477182|B+|27/09/2004|Ooty|Female|B.Tech
+STU240903|Keerthi Verma|24REG0903|AI & Data Science|II Year|A|keerthi.903@kgcas.com|9828245664|O-|21/10/2003|Tiruppur|Female|B.Tech
+STU240904|Preethi Reddy|24REG0904|Commerce|II Year|A|preethi.904@kgcas.com|9828128088|O+|06/06/2003|Sivakasi|Female|M.Com
+STU240905|Vijay Gopal|24REG0905|Tamil|I Year|B|vijay.905@kgcas.com|9897569520|AB-|28/05/2001|Tiruppur|Male|M.A.
+STU240906|Sarath Gupta|24REG0906|Electrical & Electronics|IV Year|D|sarath.906@kgcas.com|9860991731|B+|26/01/2003|Coimbatore|Male|B.E.
+STU240907|Padma Ganesan|24REG0907|Tamil|IV Year|A|padma.907@kgcas.com|9824024492|A-|05/10/2001|Dindigul|Female|M.A.
+STU240908|Jeeva Das|24REG0908|Mechanical Engineering|III Year|B|jeeva.908@kgcas.com|9815449758|B-|06/09/2002|Cuddalore|Male|M.E.
+STU240909|Amudha Muthu|24REG0909|Business Admin|I Year|A|amudha.909@kgcas.com|9815876504|B-|26/05/2002|Thoothukudi|Female|MBA
+STU240910|Jayanth Kannan|24REG0910|Computer Science|I Year|C|jayanth.910@kgcas.com|9831490977|A-|02/05/2002|Namakkal|Male|B.Tech
+STU240911|Eswari Raj|24REG0911|Chemistry|IV Year|A|eswari.911@kgcas.com|9894713209|A+|11/02/2004|Tirunelveli|Female|B.Sc.
+STU240912|Vidya Prasad|24REG0912|Civil Engineering|II Year|C|vidya.912@kgcas.com|9851567701|A+|10/04/2003|Nagapattinam|Female|B.E.
+STU240913|Chandru Pandiyan|24REG0913|Commerce|II Year|A|chandru.913@kgcas.com|9887473664|O+|18/01/2004|Thoothukudi|Male|B.Com
+STU240914|Udhay Nath|24REG0914|Electrical & Electronics|I Year|C|udhay.914@kgcas.com|9815215200|A-|25/11/2003|Perambalur|Male|B.Tech
+STU240915|Anitha Chand|24REG0915|Civil Engineering|I Year|D|anitha.915@kgcas.com|9820082756|A-|28/04/2001|Tirunelveli|Female|B.E.
+STU240916|Malathi Iyengar|24REG0916|Mechanical Engineering|III Year|A|malathi.916@kgcas.com|9825253621|B+|08/04/2001|Perambalur|Female|M.E.
+STU240917|Dinesh Babu|24REG0917|Electronics & Comm.|I Year|B|dinesh.917@kgcas.com|9899240528|O+|22/01/2004|Tirunelveli|Male|B.Tech
+STU240918|Kishore Muthu|24REG0918|Mathematics|I Year|A|kishore.918@kgcas.com|9841974656|AB+|11/10/2006|Nagercoil|Male|B.Sc.
+STU240919|Chandra Shanmugam|24REG0919|Chemistry|II Year|C|chandra.919@kgcas.com|9850752945|O+|21/03/2006|Madurai|Male|M.Sc.
+STU240920|Kishore Kannan|24REG0920|Cyber Security|I Year|B|kishore.920@kgcas.com|9878289565|O-|12/06/2001|Nagercoil|Male|B.E.
+STU240921|Aravind Raj|24REG0921|English|IV Year|B|aravind.921@kgcas.com|9821100593|O-|28/09/2006|Kumbakonam|Male|B.A.
+STU240922|Anish Iyengar|24REG0922|AI & Data Science|III Year|A|anish.922@kgcas.com|9869376265|O-|03/06/2004|Sivakasi|Male|B.Tech
+STU240923|Amudha Rao|24REG0923|Physics|IV Year|A|amudha.923@kgcas.com|9898860168|AB-|10/08/2006|Nagercoil|Female|M.Sc.
+STU240924|Saranya Mehta|24REG0924|Tamil|I Year|A|saranya.924@kgcas.com|9838514464|O-|17/02/2002|Tiruvarur|Female|B.A.
+STU240925|Geetha Murugan|24REG0925|English|II Year|A|geetha.925@kgcas.com|9857965015|AB+|02/12/2002|Dharmapuri|Female|M.A.
+STU240926|Nandhini Sharma|24REG0926|Electrical & Electronics|IV Year|A|nandhini.926@kgcas.com|9856786910|A-|15/04/2003|Kanchipuram|Female|B.E.
+STU240927|Deepa Reddy|24REG0927|Civil Engineering|II Year|A|deepa.927@kgcas.com|9837726731|AB-|04/03/2002|Thanjavur|Female|B.E.
+STU240928|Suresh Pandian|24REG0928|Information Technology|III Year|B|suresh.928@kgcas.com|9851892280|B+|20/01/2001|Pollachi|Male|MCA
+STU240929|Anish Moorthy|24REG0929|Electronics & Comm.|IV Year|A|anish.929@kgcas.com|9846206635|A+|27/10/2003|Pollachi|Male|B.E.
+STU240930|Hema Iyer|24REG0930|Civil Engineering|I Year|D|hema.930@kgcas.com|9888350334|B+|27/08/2004|Dharmapuri|Female|M.E.
+STU240931|Kishore Pillai|24REG0931|AI & Data Science|I Year|A|kishore.931@kgcas.com|9889299957|A-|12/03/2005|Theni|Male|B.E.
+STU240932|Ilakkiya Shanmugam|24REG0932|Physics|III Year|A|ilakkiya.932@kgcas.com|9896907227|O-|24/11/2005|Dharmapuri|Female|M.Sc.
+STU240933|Hemalatha Raja|24REG0933|Mechanical Engineering|II Year|C|hemalatha.933@kgcas.com|9830697110|B+|07/04/2006|Pollachi|Female|M.E.
+STU240934|Yokesh Chandra|24REG0934|Physics|I Year|A|yokesh.934@kgcas.com|9851341288|AB-|18/09/2005|Madurai|Male|B.Sc.
+STU240935|Buvana Krishnan|24REG0935|Tamil|II Year|D|buvana.935@kgcas.com|9820696463|O-|04/08/2003|Vellore|Female|M.A.
+STU240936|Pooja Prasad|24REG0936|Business Admin|III Year|B|pooja.936@kgcas.com|9838669096|A+|18/12/2003|Coimbatore|Female|B.Com
+STU240937|Kavitha Muthu|24REG0937|Tamil|IV Year|B|kavitha.937@kgcas.com|9856632808|B+|08/01/2001|Sivakasi|Female|M.A.
+STU240938|Chitra Nair|24REG0938|Electrical & Electronics|III Year|B|chitra.938@kgcas.com|9890182809|AB-|10/12/2002|Kumbakonam|Female|B.E.
+STU240939|Sathya Prasad|24REG0939|Civil Engineering|I Year|D|sathya.939@kgcas.com|9897237229|O-|23/07/2003|Dindigul|Female|B.E.
+STU240940|Chithra Muthu|24REG0940|English|I Year|B|chithra.940@kgcas.com|9818118781|A-|18/09/2002|Trichy|Female|M.A.
+STU240941|Yamini Das|24REG0941|Electronics & Comm.|II Year|B|yamini.941@kgcas.com|9831507942|O-|24/09/2005|Pudukkottai|Female|B.Tech
+STU240942|Aarthi Swamy|24REG0942|English|III Year|C|aarthi.942@kgcas.com|9829308725|A+|18/06/2006|Karur|Female|M.A.
+STU240943|Anil Varma|24REG0943|Mechanical Engineering|IV Year|C|anil.943@kgcas.com|9814311621|B-|09/04/2004|Ramanathapuram|Male|B.E.
+STU240944|Gokul Muthu|24REG0944|Business Admin|I Year|D|gokul.944@kgcas.com|9845614951|AB-|19/07/2005|Mayiladuthurai|Male|MBA
+STU240945|Shobha Iyengar|24REG0945|Business Admin|II Year|C|shobha.945@kgcas.com|9849458906|B-|06/06/2002|Kanchipuram|Female|MBA
+STU240946|Kishore Selvan|24REG0946|Civil Engineering|I Year|D|kishore.946@kgcas.com|9868258332|A+|16/07/2001|Trichy|Male|B.E.
+STU240947|Anitha Swamy|24REG0947|Information Technology|IV Year|B|anitha.947@kgcas.com|9836145349|A-|04/01/2001|Vellore|Female|B.Tech
+STU240948|Hemalatha Sekar|24REG0948|Chemistry|III Year|D|hemalatha.948@kgcas.com|9873207746|B+|12/12/2003|Kumbakonam|Female|B.Sc.
+STU240949|Dharan Reddy|24REG0949|Electronics & Comm.|IV Year|D|dharan.949@kgcas.com|9877451557|B-|06/05/2006|Coimbatore|Male|B.Tech
+STU240950|Sachin Varma|24REG0950|Business Admin|I Year|B|sachin.950@kgcas.com|9869762203|AB-|13/05/2001|Villupuram|Male|MBA
+STU240951|Mohan Swamy|24REG0951|Business Admin|I Year|D|mohan.951@kgcas.com|9812977679|A+|13/09/2004|Pudukkottai|Male|B.Com
+STU240952|Hari Nathan|24REG0952|Physics|IV Year|C|hari.952@kgcas.com|9879020719|B+|01/11/2006|Sivakasi|Male|B.Sc.
+STU240953|Surya Ganesan|24REG0953|Physics|III Year|C|surya.953@kgcas.com|9824329023|A-|10/07/2005|Thoothukudi|Male|M.Sc.
+STU240954|Raghu Chand|24REG0954|Electrical & Electronics|III Year|A|raghu.954@kgcas.com|9875376322|AB+|13/07/2005|Tiruppur|Male|B.E.
+STU240955|Thenmozhi Venkatesh|24REG0955|Mathematics|I Year|B|thenmozhi.955@kgcas.com|9870846392|B-|09/11/2005|Tirunelveli|Female|M.Sc.
+STU240956|Priya Pillai|24REG0956|Information Technology|IV Year|A|priya.956@kgcas.com|9836708094|O+|17/03/2004|Ariyalur|Female|B.E.
+STU240957|Gomathi Shanmugam|24REG0957|Electronics & Comm.|I Year|B|gomathi.957@kgcas.com|9819991313|A+|25/12/2003|Nagapattinam|Female|B.E.
+STU240958|Thenmozhi Reddy|24REG0958|Chemistry|IV Year|C|thenmozhi.958@kgcas.com|9838720296|A-|01/04/2004|Virudhunagar|Female|B.Sc.
+STU240959|Shalini Swamy|24REG0959|Civil Engineering|II Year|C|shalini.959@kgcas.com|9847940664|A-|22/01/2002|Tiruvarur|Female|M.E.
+STU240960|Buvana Babu|24REG0960|Civil Engineering|I Year|D|buvana.960@kgcas.com|9849600431|A-|11/11/2006|Kanchipuram|Female|M.E.
+STU240961|Pranav Krishnan|24REG0961|English|III Year|B|pranav.961@kgcas.com|9847878517|A+|20/02/2006|Coimbatore|Male|B.A.
+STU240962|Rohan Rangan|24REG0962|Business Admin|IV Year|C|rohan.962@kgcas.com|9836680488|AB-|28/06/2004|Nagapattinam|Male|MBA
+STU240963|Dinesh Devi|24REG0963|Electrical & Electronics|II Year|A|dinesh.963@kgcas.com|9810840995|A+|28/11/2001|Cuddalore|Male|B.E.
+STU240964|Gowri Thevar|24REG0964|AI & Data Science|I Year|B|gowri.964@kgcas.com|9834259929|AB-|28/11/2002|Nagapattinam|Female|B.E.
+STU240965|Jayant Rangan|24REG0965|Tamil|I Year|D|jayant.965@kgcas.com|9891773365|A+|10/10/2003|Nagapattinam|Male|M.A.
+STU240966|Vivek Ganesan|24REG0966|English|IV Year|A|vivek.966@kgcas.com|9814905618|B-|15/02/2004|Pollachi|Male|B.A.
+STU240967|Ravi Patel|24REG0967|Electrical & Electronics|I Year|C|ravi.967@kgcas.com|9871188537|B+|13/02/2002|Mayiladuthurai|Male|B.E.
+STU240968|Jayant Varma|24REG0968|Tamil|III Year|B|jayant.968@kgcas.com|9894915129|AB-|16/08/2003|Krishnagiri|Male|B.A.
+STU240969|Surya Mehta|24REG0969|Tamil|IV Year|D|surya.969@kgcas.com|9822577836|AB-|07/08/2003|Tiruvarur|Male|M.A.
+STU240970|Devi Swamy|24REG0970|Computer Science|III Year|B|devi.970@kgcas.com|9844194831|A-|18/10/2001|Karur|Female|B.E.
+STU240971|Amudha Raja|24REG0971|Civil Engineering|II Year|A|amudha.971@kgcas.com|9855357722|B+|16/06/2003|Dharmapuri|Female|B.E.
+STU240972|Latha Swamy|24REG0972|Mathematics|I Year|B|latha.972@kgcas.com|9819599958|O+|24/08/2001|Coimbatore|Female|B.Sc.
+STU240973|Chithra Murugan|24REG0973|Chemistry|II Year|D|chithra.973@kgcas.com|9858364301|B+|15/01/2001|Sivakasi|Female|M.Sc.
+STU240974|Hemalatha Nathan|24REG0974|Information Technology|II Year|C|hemalatha.974@kgcas.com|9884124307|AB+|12/06/2003|Villupuram|Female|B.E.
+STU240975|Sakthi Verma|24REG0975|Commerce|IV Year|C|sakthi.975@kgcas.com|9810067224|AB+|07/01/2003|Dindigul|Female|M.Com
+STU240976|Shankar Krishnan|24REG0976|Electrical & Electronics|II Year|A|shankar.976@kgcas.com|9819637201|A-|21/09/2002|Tirunelveli|Male|B.Tech
+STU240977|Surya Babu|24REG0977|Tamil|IV Year|C|surya.977@kgcas.com|9867551549|O-|10/09/2005|Hosur|Male|B.A.
+STU240978|Divya Mani|24REG0978|English|IV Year|D|divya.978@kgcas.com|9865197690|O+|25/08/2002|Madurai|Female|B.A.
+STU240979|Thenmozhi Reddy|24REG0979|Commerce|II Year|B|thenmozhi.979@kgcas.com|9866444842|B-|10/12/2004|Chennai|Female|M.Com
+STU240980|Iniyan Shanmugam|24REG0980|Civil Engineering|II Year|B|iniyan.980@kgcas.com|9866836677|B+|24/01/2006|Villupuram|Male|B.E.
+STU240981|Durga Devi|24REG0981|Commerce|I Year|D|durga.981@kgcas.com|9891498963|B+|27/11/2006|Nagercoil|Female|M.Com
+STU240982|Harini Iyengar|24REG0982|Mechanical Engineering|I Year|D|harini.982@kgcas.com|9823376998|AB+|24/05/2006|Krishnagiri|Female|M.E.
+STU240983|Jayanth Varma|24REG0983|Mechanical Engineering|IV Year|A|jayanth.983@kgcas.com|9814032296|AB+|14/11/2005|Karur|Male|B.E.
+STU240984|Ilakkiya Singh|24REG0984|Civil Engineering|II Year|D|ilakkiya.984@kgcas.com|9857755542|AB+|03/02/2003|Erode|Female|M.E.
+STU240985|Bala Iyengar|24REG0985|Information Technology|II Year|C|bala.985@kgcas.com|9883442497|A+|16/01/2002|Dindigul|Male|B.Tech
+STU240986|Archana Thevar|24REG0986|AI & Data Science|IV Year|B|archana.986@kgcas.com|9863424158|B+|19/05/2003|Ramanathapuram|Female|B.Tech
+STU240987|Kumar Bose|24REG0987|Information Technology|IV Year|A|kumar.987@kgcas.com|9819405275|B-|15/02/2006|Dindigul|Male|MCA
+STU240988|Navin Prasad|24REG0988|Computer Science|III Year|B|navin.988@kgcas.com|9895706167|AB-|26/08/2001|Salem|Male|MCA
+STU240989|Dhanalakshmi Prasad|24REG0989|Information Technology|III Year|B|dhanalakshmi.989@kgcas.com|9870496952|AB+|12/07/2001|Ariyalur|Female|MCA
+STU240990|Nirmal Selvan|24REG0990|Information Technology|II Year|D|nirmal.990@kgcas.com|9870937477|B+|28/01/2002|Tiruvarur|Male|B.Tech
+STU240991|Manoj Reddy|24REG0991|Mechanical Engineering|II Year|A|manoj.991@kgcas.com|9820504428|A-|02/11/2003|Erode|Male|M.E.
+STU240992|Vivek Reddy|24REG0992|Business Admin|IV Year|C|vivek.992@kgcas.com|9838487714|O+|27/12/2003|Krishnagiri|Male|B.Com
+STU240993|Sarath Raman|24REG0993|Electrical & Electronics|III Year|B|sarath.993@kgcas.com|9852902297|B+|01/04/2004|Theni|Male|B.Tech
+STU240994|Rajesh Reddy|24REG0994|Chemistry|I Year|C|rajesh.994@kgcas.com|9850543278|O-|14/01/2001|Ramanathapuram|Male|M.Sc.
+STU240995|Meenal Kannan|24REG0995|Mathematics|II Year|C|meenal.995@kgcas.com|9874877995|A+|09/11/2004|Tiruvarur|Female|M.Sc.
+STU240996|Devi Pillai|24REG0996|Mechanical Engineering|III Year|C|devi.996@kgcas.com|9856879900|O-|14/06/2005|Ooty|Female|M.E.
+STU240997|Sathish Gupta|24REG0997|Civil Engineering|IV Year|A|sathish.997@kgcas.com|9879039040|A-|09/06/2001|Villupuram|Male|B.E.
+STU240998|Jayasree Prasad|24REG0998|Mathematics|II Year|C|jayasree.998@kgcas.com|9869652420|O-|17/09/2001|Chennai|Female|B.Sc.
+STU240999|Selvi Muthu|24REG0999|Physics|IV Year|C|selvi.999@kgcas.com|9897996728|O+|17/05/2002|Coimbatore|Female|M.Sc.
+STU241000|Niranjana Iyer|24REG1000|Electronics & Comm.|II Year|B|niranjana.1000@kgcas.com|9846457911|B+|02/02/2002|Krishnagiri|Female|B.E.

@@ -1,0 +1,5 @@
+======================================
+  Compiling Digital Student ID System
+======================================
+
+[ERROR]  Compilation failed. See errors above.
